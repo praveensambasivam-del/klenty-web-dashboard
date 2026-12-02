@@ -780,41 +780,11 @@
      "over10": 32
     },
     "pages": {
-     "Connect AI": {
-      "avg": 49.1,
-      "visits": 76,
-      "median": 6.5,
-      "over10": 33
-     },
-     "Videos (Resources)": {
-      "avg": 15.5,
-      "visits": 30,
-      "median": 1.0,
-      "over10": 30
-     },
-     "US Dialer": {
-      "avg": 73.7,
-      "visits": 57,
-      "median": 4.0,
-      "over10": 33
-     },
-     "Global Dialer": {
-      "avg": 54.1,
-      "visits": 20,
-      "median": 4.0,
-      "over10": 30
-     },
-     "Salesloft Alt": {
-      "avg": 34.2,
-      "visits": 26,
-      "median": 2.0,
-      "over10": 35
-     },
-     "India Dialer": {
-      "avg": 32.4,
-      "visits": 42,
-      "median": 3.5,
-      "over10": 31
+     "Nooks Alt": {
+      "avg": 51.2,
+      "visits": 7,
+      "median": 31.0,
+      "over10": 57
      },
      "SEP Pricing": {
       "avg": 34.4,
@@ -822,29 +792,17 @@
       "median": 3.0,
       "over10": 32
      },
-     "Nooks Alt": {
-      "avg": 51.2,
-      "visits": 7,
-      "median": 31.0,
-      "over10": 57
+     "Global Dialer": {
+      "avg": 54.1,
+      "visits": 20,
+      "median": 4.0,
+      "over10": 30
      },
-     "Cold Calling": {
-      "avg": 4.7,
-      "visits": 4,
-      "median": 1.5,
-      "over10": 25
-     },
-     "Orum Alt": {
-      "avg": 7.7,
-      "visits": 7,
-      "median": 6.0,
-      "over10": 14
-     },
-     "Reply Alt": {
-      "avg": 1.0,
-      "visits": 4,
-      "median": 0.0,
-      "over10": 0
+     "Videos (Resources)": {
+      "avg": 15.5,
+      "visits": 30,
+      "median": 1.0,
+      "over10": 30
      },
      "Apollo Alt": {
       "avg": 20.4,
@@ -852,11 +810,35 @@
       "median": 2.0,
       "over10": 23
      },
+     "Homepage": {
+      "avg": 23.4,
+      "visits": 1655,
+      "median": 1.0,
+      "over10": 19
+     },
+     "Salesloft Alt": {
+      "avg": 34.2,
+      "visits": 26,
+      "median": 2.0,
+      "over10": 35
+     },
+     "Dialer Pricing": {
+      "avg": 29.8,
+      "visits": 122,
+      "median": 2.0,
+      "over10": 30
+     },
      "AI Call Coaching": {
       "avg": 86.2,
       "visits": 16,
       "median": 10.5,
       "over10": 50
+     },
+     "US Dialer": {
+      "avg": 73.7,
+      "visits": 57,
+      "median": 4.0,
+      "over10": 33
      },
      "Power Dialer": {
       "avg": 30.0,
@@ -864,17 +846,23 @@
       "median": 1.5,
       "over10": 21
      },
-     "Homepage": {
-      "avg": 23.4,
-      "visits": 1655,
-      "median": 1.0,
-      "over10": 19
-     },
      "Outreach Alt": {
       "avg": 58.2,
       "visits": 23,
       "median": 10.0,
       "over10": 48
+     },
+     "Connect AI": {
+      "avg": 49.1,
+      "visits": 76,
+      "median": 6.5,
+      "over10": 33
+     },
+     "India Dialer": {
+      "avg": 32.4,
+      "visits": 42,
+      "median": 3.5,
+      "over10": 31
      },
      "Parallel Dialer": {
       "avg": 70.1,
@@ -882,11 +870,23 @@
       "median": 9.0,
       "over10": 45
      },
-     "Dialer Pricing": {
-      "avg": 29.8,
-      "visits": 122,
-      "median": 2.0,
-      "over10": 30
+     "Cold Calling": {
+      "avg": 4.7,
+      "visits": 4,
+      "median": 1.5,
+      "over10": 25
+     },
+     "Reply Alt": {
+      "avg": 1.0,
+      "visits": 4,
+      "median": 0.0,
+      "over10": 0
+     },
+     "Orum Alt": {
+      "avg": 7.7,
+      "visits": 7,
+      "median": 6.0,
+      "over10": 14
      }
     }
    },
@@ -1689,41 +1689,11 @@
      "over10": 31
     },
     "pages": {
-     "Connect AI": {
-      "avg": 33.8,
-      "visits": 123,
-      "median": 4.0,
-      "over10": 39
-     },
-     "Videos (Resources)": {
-      "avg": 37.1,
-      "visits": 54,
-      "median": 6.5,
-      "over10": 44
-     },
-     "US Dialer": {
-      "avg": 39.7,
-      "visits": 84,
-      "median": 3.5,
-      "over10": 30
-     },
-     "Global Dialer": {
-      "avg": 44.5,
-      "visits": 19,
-      "median": 3.0,
-      "over10": 26
-     },
-     "Salesloft Alt": {
-      "avg": 1.2,
-      "visits": 6,
-      "median": 0.5,
-      "over10": 0
-     },
-     "India Dialer": {
-      "avg": 19.2,
-      "visits": 24,
-      "median": 5.0,
-      "over10": 33
+     "Nooks Alt": {
+      "avg": 50.5,
+      "visits": 7,
+      "median": 18.0,
+      "over10": 71
      },
      "SEP Pricing": {
       "avg": 49.8,
@@ -1731,11 +1701,89 @@
       "median": 3.0,
       "over10": 33
      },
-     "Nooks Alt": {
-      "avg": 50.5,
-      "visits": 7,
-      "median": 18.0,
-      "over10": 71
+     "Videos (Resources)": {
+      "avg": 37.1,
+      "visits": 54,
+      "median": 6.5,
+      "over10": 44
+     },
+     "Global Dialer": {
+      "avg": 44.5,
+      "visits": 19,
+      "median": 3.0,
+      "over10": 26
+     },
+     "Apollo Alt": {
+      "avg": 11.9,
+      "visits": 17,
+      "median": 0.0,
+      "over10": 18
+     },
+     "Homepage": {
+      "avg": 17.9,
+      "visits": 1736,
+      "median": 1.0,
+      "over10": 17
+     },
+     "Salesloft Alt": {
+      "avg": 1.2,
+      "visits": 6,
+      "median": 0.5,
+      "over10": 0
+     },
+     "Dialer Pricing": {
+      "avg": 43.4,
+      "visits": 147,
+      "median": 3.0,
+      "over10": 33
+     },
+     "AI Call Coaching": {
+      "avg": 8.6,
+      "visits": 15,
+      "median": 2.0,
+      "over10": 20
+     },
+     "US Dialer": {
+      "avg": 39.7,
+      "visits": 84,
+      "median": 3.5,
+      "over10": 30
+     },
+     "Power Dialer": {
+      "avg": 23.5,
+      "visits": 18,
+      "median": 10.5,
+      "over10": 50
+     },
+     "Outreach Alt": {
+      "avg": 35.7,
+      "visits": 19,
+      "median": 5.0,
+      "over10": 37
+     },
+     "Connect AI": {
+      "avg": 33.8,
+      "visits": 123,
+      "median": 4.0,
+      "over10": 39
+     },
+     "India Dialer": {
+      "avg": 19.2,
+      "visits": 24,
+      "median": 5.0,
+      "over10": 33
+     },
+     "Parallel Dialer": {
+      "avg": 9.4,
+      "visits": 23,
+      "median": 2.0,
+      "over10": 17
+     },
+     "Reply Alt": {
+      "avg": 36.0,
+      "visits": 5,
+      "median": 9.0,
+      "over10": 40
      },
      "Cold Calling": {
       "avg": 0.9,
@@ -1748,54 +1796,6 @@
       "visits": 10,
       "median": 5.5,
       "over10": 40
-     },
-     "Reply Alt": {
-      "avg": 36.0,
-      "visits": 5,
-      "median": 9.0,
-      "over10": 40
-     },
-     "Apollo Alt": {
-      "avg": 11.9,
-      "visits": 17,
-      "median": 0.0,
-      "over10": 18
-     },
-     "AI Call Coaching": {
-      "avg": 8.6,
-      "visits": 15,
-      "median": 2.0,
-      "over10": 20
-     },
-     "Power Dialer": {
-      "avg": 23.5,
-      "visits": 18,
-      "median": 10.5,
-      "over10": 50
-     },
-     "Homepage": {
-      "avg": 17.9,
-      "visits": 1736,
-      "median": 1.0,
-      "over10": 17
-     },
-     "Outreach Alt": {
-      "avg": 35.7,
-      "visits": 19,
-      "median": 5.0,
-      "over10": 37
-     },
-     "Parallel Dialer": {
-      "avg": 9.4,
-      "visits": 23,
-      "median": 2.0,
-      "over10": 17
-     },
-     "Dialer Pricing": {
-      "avg": 43.4,
-      "visits": 147,
-      "median": 3.0,
-      "over10": 33
      }
     }
    },
@@ -2576,41 +2576,11 @@
      "over10": 30
     },
     "pages": {
-     "Connect AI": {
-      "avg": 47.1,
-      "visits": 78,
-      "median": 4.0,
-      "over10": 27
-     },
-     "Videos (Resources)": {
-      "avg": 14.3,
-      "visits": 27,
-      "median": 2.0,
-      "over10": 26
-     },
-     "US Dialer": {
-      "avg": 18.4,
-      "visits": 46,
-      "median": 1.0,
-      "over10": 15
-     },
-     "Global Dialer": {
-      "avg": 20.6,
-      "visits": 29,
-      "median": 4.0,
+     "Nooks Alt": {
+      "avg": 32.3,
+      "visits": 8,
+      "median": 3.0,
       "over10": 38
-     },
-     "Salesloft Alt": {
-      "avg": 29.3,
-      "visits": 14,
-      "median": 2.0,
-      "over10": 29
-     },
-     "India Dialer": {
-      "avg": 142.4,
-      "visits": 41,
-      "median": 7.0,
-      "over10": 41
      },
      "SEP Pricing": {
       "avg": 51.3,
@@ -2618,11 +2588,89 @@
       "median": 3.0,
       "over10": 32
      },
-     "Nooks Alt": {
-      "avg": 32.3,
-      "visits": 8,
-      "median": 3.0,
+     "Global Dialer": {
+      "avg": 20.6,
+      "visits": 29,
+      "median": 4.0,
       "over10": 38
+     },
+     "Videos (Resources)": {
+      "avg": 14.3,
+      "visits": 27,
+      "median": 2.0,
+      "over10": 26
+     },
+     "Apollo Alt": {
+      "avg": 13.7,
+      "visits": 19,
+      "median": 1.0,
+      "over10": 21
+     },
+     "Homepage": {
+      "avg": 21.4,
+      "visits": 1785,
+      "median": 1.0,
+      "over10": 17
+     },
+     "Salesloft Alt": {
+      "avg": 29.3,
+      "visits": 14,
+      "median": 2.0,
+      "over10": 29
+     },
+     "Dialer Pricing": {
+      "avg": 50.5,
+      "visits": 149,
+      "median": 2.0,
+      "over10": 28
+     },
+     "AI Call Coaching": {
+      "avg": 65.6,
+      "visits": 19,
+      "median": 6.0,
+      "over10": 32
+     },
+     "US Dialer": {
+      "avg": 18.4,
+      "visits": 46,
+      "median": 1.0,
+      "over10": 15
+     },
+     "Power Dialer": {
+      "avg": 69.6,
+      "visits": 10,
+      "median": 17.5,
+      "over10": 70
+     },
+     "Outreach Alt": {
+      "avg": 39.5,
+      "visits": 25,
+      "median": 11.0,
+      "over10": 52
+     },
+     "Connect AI": {
+      "avg": 47.1,
+      "visits": 78,
+      "median": 4.0,
+      "over10": 27
+     },
+     "India Dialer": {
+      "avg": 142.4,
+      "visits": 41,
+      "median": 7.0,
+      "over10": 41
+     },
+     "Parallel Dialer": {
+      "avg": 18.7,
+      "visits": 41,
+      "median": 2.0,
+      "over10": 22
+     },
+     "Reply Alt": {
+      "avg": 24.0,
+      "visits": 2,
+      "median": 24.0,
+      "over10": 50
      },
      "Cold Calling": {
       "avg": 5.2,
@@ -2635,54 +2683,6 @@
       "visits": 11,
       "median": 13.0,
       "over10": 55
-     },
-     "Reply Alt": {
-      "avg": 24.0,
-      "visits": 2,
-      "median": 24.0,
-      "over10": 50
-     },
-     "Apollo Alt": {
-      "avg": 13.7,
-      "visits": 19,
-      "median": 1.0,
-      "over10": 21
-     },
-     "AI Call Coaching": {
-      "avg": 65.6,
-      "visits": 19,
-      "median": 6.0,
-      "over10": 32
-     },
-     "Power Dialer": {
-      "avg": 69.6,
-      "visits": 10,
-      "median": 17.5,
-      "over10": 70
-     },
-     "Homepage": {
-      "avg": 21.4,
-      "visits": 1785,
-      "median": 1.0,
-      "over10": 17
-     },
-     "Outreach Alt": {
-      "avg": 39.5,
-      "visits": 25,
-      "median": 11.0,
-      "over10": 52
-     },
-     "Parallel Dialer": {
-      "avg": 18.7,
-      "visits": 41,
-      "median": 2.0,
-      "over10": 22
-     },
-     "Dialer Pricing": {
-      "avg": 50.5,
-      "visits": 149,
-      "median": 2.0,
-      "over10": 28
      }
     }
    },
@@ -3464,11 +3464,17 @@
      "over10": 31
     },
     "pages": {
-     "Connect AI": {
-      "avg": 40.4,
-      "visits": 45,
-      "median": 2.0,
-      "over10": 27
+     "Nooks Alt": {
+      "avg": 53.0,
+      "visits": 5,
+      "median": 18.0,
+      "over10": 60
+     },
+     "SEP Pricing": {
+      "avg": 41.3,
+      "visits": 454,
+      "median": 3.0,
+      "over10": 32
      },
      "Videos (Resources)": {
       "avg": 97.8,
@@ -3476,10 +3482,10 @@
       "median": 12.0,
       "over10": 52
      },
-     "US Dialer": {
-      "avg": 6.3,
-      "visits": 28,
-      "median": 3.0,
+     "Apollo Alt": {
+      "avg": 55.2,
+      "visits": 40,
+      "median": 0.0,
       "over10": 18
      },
      "Global Dialer": {
@@ -3488,11 +3494,53 @@
       "median": 11.0,
       "over10": 58
      },
+     "Homepage": {
+      "avg": 17.6,
+      "visits": 1898,
+      "median": 1.0,
+      "over10": 18
+     },
      "Salesloft Alt": {
       "avg": 41.8,
       "visits": 7,
       "median": 4.0,
       "over10": 29
+     },
+     "Dialer Pricing": {
+      "avg": 33.4,
+      "visits": 190,
+      "median": 3.0,
+      "over10": 31
+     },
+     "AI Call Coaching": {
+      "avg": 6.4,
+      "visits": 14,
+      "median": 3.5,
+      "over10": 7
+     },
+     "US Dialer": {
+      "avg": 6.3,
+      "visits": 28,
+      "median": 3.0,
+      "over10": 18
+     },
+     "Power Dialer": {
+      "avg": 12.8,
+      "visits": 11,
+      "median": 1.0,
+      "over10": 27
+     },
+     "Outreach Alt": {
+      "avg": 35.2,
+      "visits": 10,
+      "median": 6.5,
+      "over10": 40
+     },
+     "Connect AI": {
+      "avg": 40.4,
+      "visits": 45,
+      "median": 2.0,
+      "over10": 27
      },
      "India Dialer": {
       "avg": 56.0,
@@ -3500,16 +3548,16 @@
       "median": 7.0,
       "over10": 38
      },
-     "SEP Pricing": {
-      "avg": 41.3,
-      "visits": 454,
-      "median": 3.0,
-      "over10": 32
+     "Parallel Dialer": {
+      "avg": 31.2,
+      "visits": 19,
+      "median": 4.0,
+      "over10": 42
      },
-     "Nooks Alt": {
-      "avg": 53.0,
+     "Reply Alt": {
+      "avg": 52.3,
       "visits": 5,
-      "median": 18.0,
+      "median": 48.0,
       "over10": 60
      },
      "Cold Calling": {
@@ -3523,54 +3571,6 @@
       "visits": 5,
       "median": 5.0,
       "over10": 20
-     },
-     "Reply Alt": {
-      "avg": 52.3,
-      "visits": 5,
-      "median": 48.0,
-      "over10": 60
-     },
-     "Apollo Alt": {
-      "avg": 55.2,
-      "visits": 40,
-      "median": 0.0,
-      "over10": 18
-     },
-     "AI Call Coaching": {
-      "avg": 6.4,
-      "visits": 14,
-      "median": 3.5,
-      "over10": 7
-     },
-     "Power Dialer": {
-      "avg": 12.8,
-      "visits": 11,
-      "median": 1.0,
-      "over10": 27
-     },
-     "Homepage": {
-      "avg": 17.6,
-      "visits": 1898,
-      "median": 1.0,
-      "over10": 18
-     },
-     "Outreach Alt": {
-      "avg": 35.2,
-      "visits": 10,
-      "median": 6.5,
-      "over10": 40
-     },
-     "Parallel Dialer": {
-      "avg": 31.2,
-      "visits": 19,
-      "median": 4.0,
-      "over10": 42
-     },
-     "Dialer Pricing": {
-      "avg": 33.4,
-      "visits": 190,
-      "median": 3.0,
-      "over10": 31
      }
     }
    },
@@ -4360,89 +4360,17 @@
      "over10": 31
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 24.7,
-      "visits": 4,
-      "median": 11.0,
-      "over10": 50
-     },
-     "Salesloft Alt": {
-      "avg": 3.6,
-      "visits": 6,
-      "median": 1.5,
-      "over10": 17
-     },
-     "Sales Dialer": {
-      "avg": 29.0,
-      "visits": 2,
-      "median": 14.5,
-      "over10": 50
-     },
-     "Orum Alt": {
-      "avg": 16.2,
-      "visits": 6,
-      "median": 3.5,
-      "over10": 17
-     },
-     "Power Dialer": {
-      "avg": 53.4,
-      "visits": 14,
-      "median": 12.5,
-      "over10": 57
-     },
-     "Homepage": {
-      "avg": 21.5,
-      "visits": 2116,
-      "median": 2.0,
-      "over10": 20
-     },
-     "Dialer Pricing": {
-      "avg": 101.6,
-      "visits": 172,
-      "median": 3.0,
-      "over10": 28
-     },
-     "Connect AI": {
-      "avg": 21.1,
-      "visits": 69,
-      "median": 4.0,
-      "over10": 36
-     },
-     "Videos (Resources)": {
-      "avg": 58.6,
-      "visits": 41,
-      "median": 9.0,
-      "over10": 46
-     },
-     "US Dialer": {
-      "avg": 28.6,
-      "visits": 16,
-      "median": 3.0,
-      "over10": 31
-     },
-     "India Dialer": {
-      "avg": 40.8,
-      "visits": 46,
-      "median": 4.0,
-      "over10": 26
-     },
      "SEP Pricing": {
       "avg": 34.5,
       "visits": 394,
       "median": 2.0,
       "over10": 33
      },
-     "Nooks Alt": {
-      "avg": 260.2,
-      "visits": 13,
-      "median": 20.0,
-      "over10": 62
-     },
-     "Cold Calling": {
-      "avg": 3.5,
-      "visits": 7,
-      "median": 2.0,
-      "over10": 0
+     "Global Dialer": {
+      "avg": 24.7,
+      "visits": 4,
+      "median": 11.0,
+      "over10": 50
      },
      "Apollo Alt": {
       "avg": 73.2,
@@ -4450,11 +4378,65 @@
       "median": 6.0,
       "over10": 43
      },
+     "Homepage": {
+      "avg": 21.5,
+      "visits": 2116,
+      "median": 2.0,
+      "over10": 20
+     },
+     "Salesloft Alt": {
+      "avg": 3.6,
+      "visits": 6,
+      "median": 1.5,
+      "over10": 17
+     },
      "AI Call Coaching": {
       "avg": 13.5,
       "visits": 2,
       "median": 13.5,
       "over10": 100
+     },
+     "US Dialer": {
+      "avg": 28.6,
+      "visits": 16,
+      "median": 3.0,
+      "over10": 31
+     },
+     "Sales Dialer": {
+      "avg": 29.0,
+      "visits": 2,
+      "median": 14.5,
+      "over10": 50
+     },
+     "Reply Alt": {
+      "avg": 62.0,
+      "visits": 4,
+      "median": 13.5,
+      "over10": 75
+     },
+     "Nooks Alt": {
+      "avg": 260.2,
+      "visits": 13,
+      "median": 20.0,
+      "over10": 62
+     },
+     "Videos (Resources)": {
+      "avg": 58.6,
+      "visits": 41,
+      "median": 9.0,
+      "over10": 46
+     },
+     "Dialer Pricing": {
+      "avg": 101.6,
+      "visits": 172,
+      "median": 3.0,
+      "over10": 28
+     },
+     "Power Dialer": {
+      "avg": 53.4,
+      "visits": 14,
+      "median": 12.5,
+      "over10": 57
      },
      "Outreach Alt": {
       "avg": 30.1,
@@ -4462,17 +4444,35 @@
       "median": 8.0,
       "over10": 46
      },
+     "Connect AI": {
+      "avg": 21.1,
+      "visits": 69,
+      "median": 4.0,
+      "over10": 36
+     },
+     "India Dialer": {
+      "avg": 40.8,
+      "visits": 46,
+      "median": 4.0,
+      "over10": 26
+     },
      "Parallel Dialer": {
       "avg": 68.2,
       "visits": 39,
       "median": 6.0,
       "over10": 38
      },
-     "Reply Alt": {
-      "avg": 62.0,
-      "visits": 4,
-      "median": 13.5,
-      "over10": 75
+     "Cold Calling": {
+      "avg": 3.5,
+      "visits": 7,
+      "median": 2.0,
+      "over10": 0
+     },
+     "Orum Alt": {
+      "avg": 16.2,
+      "visits": 6,
+      "median": 3.5,
+      "over10": 17
      }
     }
    },
@@ -5266,11 +5266,17 @@
      "over10": 27
     },
     "pages": {
-     "Connect AI": {
-      "avg": 20.7,
-      "visits": 73,
-      "median": 4.0,
-      "over10": 30
+     "Nooks Alt": {
+      "avg": 50.1,
+      "visits": 35,
+      "median": 2.0,
+      "over10": 23
+     },
+     "SEP Pricing": {
+      "avg": 32.0,
+      "visits": 376,
+      "median": 2.0,
+      "over10": 29
      },
      "Videos (Resources)": {
       "avg": 11.6,
@@ -5278,11 +5284,11 @@
       "median": 4.0,
       "over10": 29
      },
-     "US Dialer": {
-      "avg": 23.3,
-      "visits": 15,
-      "median": 10.0,
-      "over10": 40
+     "Apollo Alt": {
+      "avg": 28.5,
+      "visits": 17,
+      "median": 5.0,
+      "over10": 35
      },
      "Global Dialer": {
       "avg": 9.6,
@@ -5290,10 +5296,52 @@
       "median": 2.0,
       "over10": 22
      },
+     "Homepage": {
+      "avg": 19.6,
+      "visits": 1930,
+      "median": 1.0,
+      "over10": 16
+     },
      "Salesloft Alt": {
       "avg": 23.6,
       "visits": 10,
       "median": 2.5,
+      "over10": 30
+     },
+     "Dialer Pricing": {
+      "avg": 34.6,
+      "visits": 121,
+      "median": 4.0,
+      "over10": 33
+     },
+     "AI Call Coaching": {
+      "avg": 8.0,
+      "visits": 1,
+      "median": 8.0,
+      "over10": 0
+     },
+     "US Dialer": {
+      "avg": 23.3,
+      "visits": 15,
+      "median": 10.0,
+      "over10": 40
+     },
+     "Power Dialer": {
+      "avg": 8.7,
+      "visits": 3,
+      "median": 3.0,
+      "over10": 33
+     },
+     "Outreach Alt": {
+      "avg": 26.6,
+      "visits": 18,
+      "median": 2.0,
+      "over10": 39
+     },
+     "Connect AI": {
+      "avg": 20.7,
+      "visits": 73,
+      "median": 4.0,
       "over10": 30
      },
      "India Dialer": {
@@ -5302,17 +5350,17 @@
       "median": 3.0,
       "over10": 29
      },
-     "SEP Pricing": {
-      "avg": 32.0,
-      "visits": 376,
-      "median": 2.0,
-      "over10": 29
+     "Parallel Dialer": {
+      "avg": 26.2,
+      "visits": 20,
+      "median": 6.5,
+      "over10": 40
      },
-     "Nooks Alt": {
-      "avg": 50.1,
-      "visits": 35,
-      "median": 2.0,
-      "over10": 23
+     "Reply Alt": {
+      "avg": 11.1,
+      "visits": 10,
+      "median": 0.5,
+      "over10": 30
      },
      "Cold Calling": {
       "avg": 1.7,
@@ -5325,54 +5373,6 @@
       "visits": 12,
       "median": 4.0,
       "over10": 17
-     },
-     "Reply Alt": {
-      "avg": 11.1,
-      "visits": 10,
-      "median": 0.5,
-      "over10": 30
-     },
-     "Apollo Alt": {
-      "avg": 28.5,
-      "visits": 17,
-      "median": 5.0,
-      "over10": 35
-     },
-     "AI Call Coaching": {
-      "avg": 8.0,
-      "visits": 1,
-      "median": 8.0,
-      "over10": 0
-     },
-     "Power Dialer": {
-      "avg": 8.7,
-      "visits": 3,
-      "median": 3.0,
-      "over10": 33
-     },
-     "Homepage": {
-      "avg": 19.6,
-      "visits": 1930,
-      "median": 1.0,
-      "over10": 16
-     },
-     "Outreach Alt": {
-      "avg": 26.6,
-      "visits": 18,
-      "median": 2.0,
-      "over10": 39
-     },
-     "Parallel Dialer": {
-      "avg": 26.2,
-      "visits": 20,
-      "median": 6.5,
-      "over10": 40
-     },
-     "Dialer Pricing": {
-      "avg": 34.6,
-      "visits": 121,
-      "median": 4.0,
-      "over10": 33
      }
     }
    },
@@ -6176,41 +6176,11 @@
      "over10": 29
     },
     "pages": {
-     "Connect AI": {
-      "avg": 27.3,
-      "visits": 44,
-      "median": 5.0,
-      "over10": 36
-     },
-     "Videos (Resources)": {
-      "avg": 75.9,
-      "visits": 42,
-      "median": 12.0,
-      "over10": 50
-     },
-     "US Dialer": {
-      "avg": 21.8,
-      "visits": 33,
-      "median": 2.0,
-      "over10": 27
-     },
-     "Global Dialer": {
-      "avg": 9.4,
-      "visits": 11,
-      "median": 2.0,
-      "over10": 18
-     },
-     "Salesloft Alt": {
-      "avg": 2.5,
-      "visits": 8,
-      "median": 0.0,
-      "over10": 12
-     },
-     "India Dialer": {
-      "avg": 21.5,
-      "visits": 18,
-      "median": 6.5,
-      "over10": 39
+     "Nooks Alt": {
+      "avg": 9.7,
+      "visits": 7,
+      "median": 3.0,
+      "over10": 29
      },
      "SEP Pricing": {
       "avg": 36.4,
@@ -6218,11 +6188,89 @@
       "median": 4.0,
       "over10": 32
      },
-     "Nooks Alt": {
-      "avg": 9.7,
-      "visits": 7,
+     "Videos (Resources)": {
+      "avg": 75.9,
+      "visits": 42,
+      "median": 12.0,
+      "over10": 50
+     },
+     "Apollo Alt": {
+      "avg": 17.4,
+      "visits": 17,
+      "median": 1.0,
+      "over10": 18
+     },
+     "Global Dialer": {
+      "avg": 9.4,
+      "visits": 11,
+      "median": 2.0,
+      "over10": 18
+     },
+     "Homepage": {
+      "avg": 17.5,
+      "visits": 1571,
+      "median": 1.0,
+      "over10": 16
+     },
+     "Salesloft Alt": {
+      "avg": 2.5,
+      "visits": 8,
+      "median": 0.0,
+      "over10": 12
+     },
+     "Dialer Pricing": {
+      "avg": 28.4,
+      "visits": 93,
+      "median": 2.0,
+      "over10": 34
+     },
+     "AI Call Coaching": {
+      "avg": 21.6,
+      "visits": 13,
       "median": 3.0,
-      "over10": 29
+      "over10": 15
+     },
+     "US Dialer": {
+      "avg": 21.8,
+      "visits": 33,
+      "median": 2.0,
+      "over10": 27
+     },
+     "Power Dialer": {
+      "avg": 15.3,
+      "visits": 4,
+      "median": 2.5,
+      "over10": 25
+     },
+     "Outreach Alt": {
+      "avg": 41.4,
+      "visits": 22,
+      "median": 2.0,
+      "over10": 32
+     },
+     "Connect AI": {
+      "avg": 27.3,
+      "visits": 44,
+      "median": 5.0,
+      "over10": 36
+     },
+     "India Dialer": {
+      "avg": 21.5,
+      "visits": 18,
+      "median": 6.5,
+      "over10": 39
+     },
+     "Parallel Dialer": {
+      "avg": 36.1,
+      "visits": 22,
+      "median": 8.5,
+      "over10": 45
+     },
+     "Reply Alt": {
+      "avg": 23.8,
+      "visits": 12,
+      "median": 2.5,
+      "over10": 33
      },
      "Cold Calling": {
       "avg": 8.3,
@@ -6235,54 +6283,6 @@
       "visits": 12,
       "median": 7.0,
       "over10": 50
-     },
-     "Reply Alt": {
-      "avg": 23.8,
-      "visits": 12,
-      "median": 2.5,
-      "over10": 33
-     },
-     "Apollo Alt": {
-      "avg": 17.4,
-      "visits": 17,
-      "median": 1.0,
-      "over10": 18
-     },
-     "AI Call Coaching": {
-      "avg": 21.6,
-      "visits": 13,
-      "median": 3.0,
-      "over10": 15
-     },
-     "Power Dialer": {
-      "avg": 15.3,
-      "visits": 4,
-      "median": 2.5,
-      "over10": 25
-     },
-     "Homepage": {
-      "avg": 17.5,
-      "visits": 1571,
-      "median": 1.0,
-      "over10": 16
-     },
-     "Outreach Alt": {
-      "avg": 41.4,
-      "visits": 22,
-      "median": 2.0,
-      "over10": 32
-     },
-     "Parallel Dialer": {
-      "avg": 36.1,
-      "visits": 22,
-      "median": 8.5,
-      "over10": 45
-     },
-     "Dialer Pricing": {
-      "avg": 28.4,
-      "visits": 93,
-      "median": 2.0,
-      "over10": 34
      }
     }
    },
@@ -7102,95 +7102,17 @@
      "over10": 30
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 24.4,
-      "visits": 14,
-      "median": 11.0,
-      "over10": 50
-     },
-     "Salesloft Alt": {
-      "avg": 24.8,
-      "visits": 16,
-      "median": 2.0,
-      "over10": 38
-     },
-     "Dynamic Presence": {
-      "avg": 19.2,
-      "visits": 58,
-      "median": 2.5,
-      "over10": 28
-     },
-     "Gong Integration": {
-      "avg": 195.4,
-      "visits": 67,
-      "median": 9.0,
-      "over10": 43
-     },
-     "Orum Alt": {
-      "avg": 24.9,
-      "visits": 11,
-      "median": 3.0,
-      "over10": 36
-     },
-     "Power Dialer": {
-      "avg": 29.8,
-      "visits": 7,
-      "median": 18.0,
-      "over10": 57
-     },
-     "Homepage": {
-      "avg": 17.7,
-      "visits": 1891,
-      "median": 1.0,
-      "over10": 16
-     },
-     "Dialer Pricing": {
-      "avg": 71.6,
-      "visits": 174,
-      "median": 2.0,
-      "over10": 31
-     },
-     "Connect AI": {
-      "avg": 41.1,
-      "visits": 44,
-      "median": 9.5,
-      "over10": 45
-     },
-     "Videos (Resources)": {
-      "avg": 59.1,
-      "visits": 60,
-      "median": 3.5,
-      "over10": 33
-     },
-     "US Dialer": {
-      "avg": 37.8,
-      "visits": 42,
-      "median": 6.0,
-      "over10": 33
-     },
-     "India Dialer": {
-      "avg": 6.8,
-      "visits": 16,
-      "median": 0.0,
-      "over10": 12
-     },
      "SEP Pricing": {
       "avg": 39.1,
       "visits": 358,
       "median": 3.0,
       "over10": 30
      },
-     "Nooks Alt": {
-      "avg": 44.3,
-      "visits": 16,
-      "median": 13.0,
-      "over10": 56
-     },
-     "Cold Calling": {
-      "avg": 10.0,
-      "visits": 3,
-      "median": 6.0,
-      "over10": 33
+     "Global Dialer": {
+      "avg": 24.4,
+      "visits": 14,
+      "median": 11.0,
+      "over10": 50
      },
      "Apollo Alt": {
       "avg": 20.1,
@@ -7198,11 +7120,71 @@
       "median": 2.0,
       "over10": 35
      },
+     "Homepage": {
+      "avg": 17.7,
+      "visits": 1891,
+      "median": 1.0,
+      "over10": 16
+     },
+     "Salesloft Alt": {
+      "avg": 24.8,
+      "visits": 16,
+      "median": 2.0,
+      "over10": 38
+     },
      "AI Call Coaching": {
       "avg": 11.8,
       "visits": 6,
       "median": 3.0,
       "over10": 17
+     },
+     "US Dialer": {
+      "avg": 37.8,
+      "visits": 42,
+      "median": 6.0,
+      "over10": 33
+     },
+     "Reply Alt": {
+      "avg": 14.5,
+      "visits": 9,
+      "median": 1.0,
+      "over10": 11
+     },
+     "Nooks Alt": {
+      "avg": 44.3,
+      "visits": 16,
+      "median": 13.0,
+      "over10": 56
+     },
+     "Videos (Resources)": {
+      "avg": 59.1,
+      "visits": 60,
+      "median": 3.5,
+      "over10": 33
+     },
+     "Dynamic Presence": {
+      "avg": 19.2,
+      "visits": 58,
+      "median": 2.5,
+      "over10": 28
+     },
+     "Dialer Pricing": {
+      "avg": 71.6,
+      "visits": 174,
+      "median": 2.0,
+      "over10": 31
+     },
+     "Gong Integration": {
+      "avg": 195.4,
+      "visits": 67,
+      "median": 9.0,
+      "over10": 43
+     },
+     "Power Dialer": {
+      "avg": 29.8,
+      "visits": 7,
+      "median": 18.0,
+      "over10": 57
      },
      "Outreach Alt": {
       "avg": 31.7,
@@ -7210,17 +7192,35 @@
       "median": 6.0,
       "over10": 40
      },
+     "Connect AI": {
+      "avg": 41.1,
+      "visits": 44,
+      "median": 9.5,
+      "over10": 45
+     },
+     "India Dialer": {
+      "avg": 6.8,
+      "visits": 16,
+      "median": 0.0,
+      "over10": 12
+     },
      "Parallel Dialer": {
       "avg": 48.7,
       "visits": 28,
       "median": 1.0,
       "over10": 25
      },
-     "Reply Alt": {
-      "avg": 14.5,
-      "visits": 9,
-      "median": 1.0,
-      "over10": 11
+     "Cold Calling": {
+      "avg": 10.0,
+      "visits": 3,
+      "median": 6.0,
+      "over10": 33
+     },
+     "Orum Alt": {
+      "avg": 24.9,
+      "visits": 11,
+      "median": 3.0,
+      "over10": 36
      }
     }
    },
@@ -8001,95 +8001,17 @@
      "over10": 26
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 33.6,
-      "visits": 7,
-      "median": 3.0,
-      "over10": 43
-     },
-     "Salesloft Alt": {
-      "avg": 59.7,
-      "visits": 6,
-      "median": 9.5,
-      "over10": 50
-     },
-     "Dynamic Presence": {
-      "avg": 18.5,
-      "visits": 40,
-      "median": 2.0,
-      "over10": 25
-     },
-     "Gong Integration": {
-      "avg": 12.1,
-      "visits": 15,
-      "median": 0.0,
-      "over10": 40
-     },
-     "Orum Alt": {
-      "avg": 22.0,
-      "visits": 8,
-      "median": 9.5,
-      "over10": 50
-     },
-     "Power Dialer": {
-      "avg": 1.0,
-      "visits": 1,
-      "median": 1.0,
-      "over10": 0
-     },
-     "Homepage": {
-      "avg": 18.7,
-      "visits": 1706,
-      "median": 1.0,
-      "over10": 16
-     },
-     "Dialer Pricing": {
-      "avg": 50.1,
-      "visits": 131,
-      "median": 3.0,
-      "over10": 34
-     },
-     "Connect AI": {
-      "avg": 18.5,
-      "visits": 41,
-      "median": 2.0,
-      "over10": 24
-     },
-     "Videos (Resources)": {
-      "avg": 28.0,
-      "visits": 19,
-      "median": 9.0,
-      "over10": 47
-     },
-     "US Dialer": {
-      "avg": 40.1,
-      "visits": 23,
-      "median": 13.0,
-      "over10": 52
-     },
-     "India Dialer": {
-      "avg": 26.2,
-      "visits": 15,
-      "median": 4.0,
-      "over10": 27
-     },
      "SEP Pricing": {
       "avg": 37.9,
       "visits": 268,
       "median": 2.0,
       "over10": 29
      },
-     "Nooks Alt": {
-      "avg": 136.0,
-      "visits": 9,
-      "median": 10.0,
-      "over10": 44
-     },
-     "Cold Calling": {
-      "avg": 2.0,
-      "visits": 2,
-      "median": 2.0,
-      "over10": 0
+     "Global Dialer": {
+      "avg": 33.6,
+      "visits": 7,
+      "median": 3.0,
+      "over10": 43
      },
      "Apollo Alt": {
       "avg": 12.0,
@@ -8097,10 +8019,70 @@
       "median": 1.0,
       "over10": 29
      },
+     "Homepage": {
+      "avg": 18.7,
+      "visits": 1706,
+      "median": 1.0,
+      "over10": 16
+     },
+     "Salesloft Alt": {
+      "avg": 59.7,
+      "visits": 6,
+      "median": 9.5,
+      "over10": 50
+     },
      "AI Call Coaching": {
       "avg": 1.2,
       "visits": 5,
       "median": 0.0,
+      "over10": 0
+     },
+     "US Dialer": {
+      "avg": 40.1,
+      "visits": 23,
+      "median": 13.0,
+      "over10": 52
+     },
+     "Reply Alt": {
+      "avg": 12.0,
+      "visits": 3,
+      "median": 0.0,
+      "over10": 33
+     },
+     "Nooks Alt": {
+      "avg": 136.0,
+      "visits": 9,
+      "median": 10.0,
+      "over10": 44
+     },
+     "Videos (Resources)": {
+      "avg": 28.0,
+      "visits": 19,
+      "median": 9.0,
+      "over10": 47
+     },
+     "Dynamic Presence": {
+      "avg": 18.5,
+      "visits": 40,
+      "median": 2.0,
+      "over10": 25
+     },
+     "Dialer Pricing": {
+      "avg": 50.1,
+      "visits": 131,
+      "median": 3.0,
+      "over10": 34
+     },
+     "Gong Integration": {
+      "avg": 12.1,
+      "visits": 15,
+      "median": 0.0,
+      "over10": 40
+     },
+     "Power Dialer": {
+      "avg": 1.0,
+      "visits": 1,
+      "median": 1.0,
       "over10": 0
      },
      "Outreach Alt": {
@@ -8109,17 +8091,35 @@
       "median": 12.0,
       "over10": 56
      },
+     "Connect AI": {
+      "avg": 18.5,
+      "visits": 41,
+      "median": 2.0,
+      "over10": 24
+     },
+     "India Dialer": {
+      "avg": 26.2,
+      "visits": 15,
+      "median": 4.0,
+      "over10": 27
+     },
      "Parallel Dialer": {
       "avg": 6.7,
       "visits": 3,
       "median": 4.0,
       "over10": 33
      },
-     "Reply Alt": {
-      "avg": 12.0,
-      "visits": 3,
-      "median": 0.0,
-      "over10": 33
+     "Cold Calling": {
+      "avg": 2.0,
+      "visits": 2,
+      "median": 2.0,
+      "over10": 0
+     },
+     "Orum Alt": {
+      "avg": 22.0,
+      "visits": 8,
+      "median": 9.5,
+      "over10": 50
      }
     }
    },
@@ -8947,95 +8947,17 @@
      "over10": 28
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 19.1,
-      "visits": 16,
-      "median": 5.5,
-      "over10": 38
-     },
-     "Salesloft Alt": {
-      "avg": 21.0,
-      "visits": 7,
-      "median": 7.0,
-      "over10": 29
-     },
-     "Dynamic Presence": {
-      "avg": 42.9,
-      "visits": 37,
-      "median": 1.0,
-      "over10": 24
-     },
-     "Gong Integration": {
-      "avg": 13.8,
-      "visits": 8,
-      "median": 7.5,
-      "over10": 25
-     },
-     "Orum Alt": {
-      "avg": 11.0,
-      "visits": 7,
-      "median": 2.0,
-      "over10": 14
-     },
-     "Power Dialer": {
-      "avg": 7.0,
-      "visits": 9,
-      "median": 5.0,
-      "over10": 0
-     },
-     "Homepage": {
-      "avg": 17.0,
-      "visits": 1607,
-      "median": 1.0,
-      "over10": 15
-     },
-     "Dialer Pricing": {
-      "avg": 50.7,
-      "visits": 132,
-      "median": 1.5,
-      "over10": 25
-     },
-     "Connect AI": {
-      "avg": 19.8,
-      "visits": 65,
-      "median": 3.0,
-      "over10": 25
-     },
-     "Videos (Resources)": {
-      "avg": 57.3,
-      "visits": 29,
-      "median": 6.0,
-      "over10": 31
-     },
-     "US Dialer": {
-      "avg": 30.5,
-      "visits": 31,
-      "median": 13.0,
-      "over10": 55
-     },
-     "India Dialer": {
-      "avg": 27.4,
-      "visits": 39,
-      "median": 5.0,
-      "over10": 36
-     },
      "SEP Pricing": {
       "avg": 33.3,
       "visits": 349,
       "median": 2.0,
       "over10": 23
      },
-     "Nooks Alt": {
-      "avg": 67.7,
-      "visits": 11,
-      "median": 13.0,
-      "over10": 64
-     },
-     "Cold Calling": {
-      "avg": 15.0,
-      "visits": 6,
-      "median": 3.5,
-      "over10": 17
+     "Global Dialer": {
+      "avg": 19.1,
+      "visits": 16,
+      "median": 5.5,
+      "over10": 38
      },
      "Apollo Alt": {
       "avg": 42.5,
@@ -9043,11 +8965,71 @@
       "median": 4.0,
       "over10": 44
      },
+     "Homepage": {
+      "avg": 17.0,
+      "visits": 1607,
+      "median": 1.0,
+      "over10": 15
+     },
+     "Salesloft Alt": {
+      "avg": 21.0,
+      "visits": 7,
+      "median": 7.0,
+      "over10": 29
+     },
      "AI Call Coaching": {
       "avg": 6.7,
       "visits": 8,
       "median": 4.5,
       "over10": 12
+     },
+     "US Dialer": {
+      "avg": 30.5,
+      "visits": 31,
+      "median": 13.0,
+      "over10": 55
+     },
+     "Reply Alt": {
+      "avg": 4.7,
+      "visits": 7,
+      "median": 5.3,
+      "over10": 0
+     },
+     "Nooks Alt": {
+      "avg": 67.7,
+      "visits": 11,
+      "median": 13.0,
+      "over10": 64
+     },
+     "Videos (Resources)": {
+      "avg": 57.3,
+      "visits": 29,
+      "median": 6.0,
+      "over10": 31
+     },
+     "Dynamic Presence": {
+      "avg": 42.9,
+      "visits": 37,
+      "median": 1.0,
+      "over10": 24
+     },
+     "Dialer Pricing": {
+      "avg": 50.7,
+      "visits": 132,
+      "median": 1.5,
+      "over10": 25
+     },
+     "Gong Integration": {
+      "avg": 13.8,
+      "visits": 8,
+      "median": 7.5,
+      "over10": 25
+     },
+     "Power Dialer": {
+      "avg": 7.0,
+      "visits": 9,
+      "median": 5.0,
+      "over10": 0
      },
      "Outreach Alt": {
       "avg": 89.6,
@@ -9055,17 +9037,35 @@
       "median": 4.0,
       "over10": 37
      },
+     "Connect AI": {
+      "avg": 19.8,
+      "visits": 65,
+      "median": 3.0,
+      "over10": 25
+     },
+     "India Dialer": {
+      "avg": 27.4,
+      "visits": 39,
+      "median": 5.0,
+      "over10": 36
+     },
      "Parallel Dialer": {
       "avg": 42.6,
       "visits": 36,
       "median": 3.5,
       "over10": 36
      },
-     "Reply Alt": {
-      "avg": 4.7,
+     "Cold Calling": {
+      "avg": 15.0,
+      "visits": 6,
+      "median": 3.5,
+      "over10": 17
+     },
+     "Orum Alt": {
+      "avg": 11.0,
       "visits": 7,
-      "median": 5.3,
-      "over10": 0
+      "median": 2.0,
+      "over10": 14
      }
     }
    },
@@ -9842,95 +9842,17 @@
      "over10": 29
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 23.9,
-      "visits": 20,
-      "median": 4.5,
-      "over10": 40
-     },
-     "Salesloft Alt": {
-      "avg": 27.1,
-      "visits": 16,
-      "median": 1.0,
-      "over10": 25
-     },
-     "Dynamic Presence": {
-      "avg": 51.3,
-      "visits": 31,
-      "median": 6.0,
-      "over10": 45
-     },
-     "Gong Integration": {
-      "avg": 8.3,
-      "visits": 9,
-      "median": 3.0,
-      "over10": 22
-     },
-     "Orum Alt": {
-      "avg": 14.2,
-      "visits": 11,
-      "median": 2.0,
-      "over10": 27
-     },
-     "Power Dialer": {
-      "avg": 115.4,
-      "visits": 31,
-      "median": 22.0,
-      "over10": 55
-     },
-     "Homepage": {
-      "avg": 15.9,
-      "visits": 1888,
-      "median": 1.0,
-      "over10": 15
-     },
-     "Dialer Pricing": {
-      "avg": 61.7,
-      "visits": 180,
-      "median": 1.0,
-      "over10": 29
-     },
-     "Connect AI": {
-      "avg": 53.9,
-      "visits": 76,
-      "median": 13.0,
-      "over10": 53
-     },
-     "Videos (Resources)": {
-      "avg": 30.1,
-      "visits": 38,
-      "median": 3.5,
-      "over10": 34
-     },
-     "US Dialer": {
-      "avg": 31.4,
-      "visits": 10,
-      "median": 15.0,
-      "over10": 60
-     },
-     "India Dialer": {
-      "avg": 13.7,
-      "visits": 26,
-      "median": 3.0,
-      "over10": 19
-     },
      "SEP Pricing": {
       "avg": 32.2,
       "visits": 386,
       "median": 2.0,
       "over10": 26
      },
-     "Nooks Alt": {
-      "avg": 86.5,
-      "visits": 32,
+     "Global Dialer": {
+      "avg": 23.9,
+      "visits": 20,
       "median": 4.5,
-      "over10": 38
-     },
-     "Cold Calling": {
-      "avg": 8.0,
-      "visits": 6,
-      "median": 2.5,
-      "over10": 33
+      "over10": 40
      },
      "Apollo Alt": {
       "avg": 44.6,
@@ -9938,11 +9860,71 @@
       "median": 5.0,
       "over10": 41
      },
+     "Homepage": {
+      "avg": 15.9,
+      "visits": 1888,
+      "median": 1.0,
+      "over10": 15
+     },
+     "Salesloft Alt": {
+      "avg": 27.1,
+      "visits": 16,
+      "median": 1.0,
+      "over10": 25
+     },
      "AI Call Coaching": {
       "avg": 38.5,
       "visits": 23,
       "median": 9.0,
       "over10": 39
+     },
+     "US Dialer": {
+      "avg": 31.4,
+      "visits": 10,
+      "median": 15.0,
+      "over10": 60
+     },
+     "Reply Alt": {
+      "avg": 6.8,
+      "visits": 8,
+      "median": 1.5,
+      "over10": 12
+     },
+     "Nooks Alt": {
+      "avg": 86.5,
+      "visits": 32,
+      "median": 4.5,
+      "over10": 38
+     },
+     "Videos (Resources)": {
+      "avg": 30.1,
+      "visits": 38,
+      "median": 3.5,
+      "over10": 34
+     },
+     "Dynamic Presence": {
+      "avg": 51.3,
+      "visits": 31,
+      "median": 6.0,
+      "over10": 45
+     },
+     "Dialer Pricing": {
+      "avg": 61.7,
+      "visits": 180,
+      "median": 1.0,
+      "over10": 29
+     },
+     "Gong Integration": {
+      "avg": 8.3,
+      "visits": 9,
+      "median": 3.0,
+      "over10": 22
+     },
+     "Power Dialer": {
+      "avg": 115.4,
+      "visits": 31,
+      "median": 22.0,
+      "over10": 55
      },
      "Outreach Alt": {
       "avg": 60.4,
@@ -9950,17 +9932,35 @@
       "median": 5.2,
       "over10": 35
      },
+     "Connect AI": {
+      "avg": 53.9,
+      "visits": 76,
+      "median": 13.0,
+      "over10": 53
+     },
+     "India Dialer": {
+      "avg": 13.7,
+      "visits": 26,
+      "median": 3.0,
+      "over10": 19
+     },
      "Parallel Dialer": {
       "avg": 59.3,
       "visits": 31,
       "median": 9.0,
       "over10": 45
      },
-     "Reply Alt": {
-      "avg": 6.8,
-      "visits": 8,
-      "median": 1.5,
-      "over10": 12
+     "Cold Calling": {
+      "avg": 8.0,
+      "visits": 6,
+      "median": 2.5,
+      "over10": 33
+     },
+     "Orum Alt": {
+      "avg": 14.2,
+      "visits": 11,
+      "median": 2.0,
+      "over10": 27
      }
     }
    },
@@ -10755,95 +10755,17 @@
      "over10": 26
     },
     "pages": {
-     "Global Dialer": {
-      "avg": 25.6,
-      "visits": 11,
-      "median": 12.0,
-      "over10": 64
-     },
-     "Salesloft Alt": {
-      "avg": 17.0,
-      "visits": 6,
-      "median": 8.0,
-      "over10": 50
-     },
-     "Dynamic Presence": {
-      "avg": 19.8,
-      "visits": 30,
-      "median": 1.5,
-      "over10": 17
-     },
-     "Gong Integration": {
-      "avg": 3.7,
-      "visits": 7,
-      "median": 0.0,
-      "over10": 14
-     },
-     "Orum Alt": {
-      "avg": 2.5,
-      "visits": 4,
-      "median": 0.5,
-      "over10": 0
-     },
-     "Power Dialer": {
-      "avg": 17.5,
-      "visits": 22,
-      "median": 3.0,
-      "over10": 36
-     },
-     "Homepage": {
-      "avg": 12.6,
-      "visits": 1728,
-      "median": 1.0,
-      "over10": 15
-     },
-     "Dialer Pricing": {
-      "avg": 39.2,
-      "visits": 124,
-      "median": 1.5,
-      "over10": 29
-     },
-     "Connect AI": {
-      "avg": 16.5,
-      "visits": 26,
-      "median": 5.5,
-      "over10": 35
-     },
-     "Videos (Resources)": {
-      "avg": 45.5,
-      "visits": 23,
-      "median": 4.0,
-      "over10": 39
-     },
-     "US Dialer": {
-      "avg": 16.7,
-      "visits": 8,
-      "median": 10.5,
-      "over10": 50
-     },
-     "India Dialer": {
-      "avg": 8.9,
-      "visits": 17,
-      "median": 3.0,
-      "over10": 29
-     },
      "SEP Pricing": {
       "avg": 36.0,
       "visits": 305,
       "median": 3.0,
       "over10": 32
      },
-     "Nooks Alt": {
-      "avg": 11.7,
-      "visits": 4,
-      "median": 0.0,
-      "over10": 25
-     },
-     "Cold Calling": {
-      "avg": 0.0,
-      "visits": 3,
-      "median": 0.0,
-      "over10": 0
+     "Global Dialer": {
+      "avg": 25.6,
+      "visits": 11,
+      "median": 12.0,
+      "over10": 64
      },
      "Apollo Alt": {
       "avg": 14.4,
@@ -10851,11 +10773,71 @@
       "median": 1.0,
       "over10": 29
      },
+     "Homepage": {
+      "avg": 12.6,
+      "visits": 1728,
+      "median": 1.0,
+      "over10": 15
+     },
+     "Salesloft Alt": {
+      "avg": 17.0,
+      "visits": 6,
+      "median": 8.0,
+      "over10": 50
+     },
      "AI Call Coaching": {
       "avg": 4.0,
       "visits": 7,
       "median": 4.0,
       "over10": 14
+     },
+     "US Dialer": {
+      "avg": 16.7,
+      "visits": 8,
+      "median": 10.5,
+      "over10": 50
+     },
+     "Reply Alt": {
+      "avg": 28.9,
+      "visits": 18,
+      "median": 0.0,
+      "over10": 22
+     },
+     "Nooks Alt": {
+      "avg": 11.7,
+      "visits": 4,
+      "median": 0.0,
+      "over10": 25
+     },
+     "Videos (Resources)": {
+      "avg": 45.5,
+      "visits": 23,
+      "median": 4.0,
+      "over10": 39
+     },
+     "Dynamic Presence": {
+      "avg": 19.8,
+      "visits": 30,
+      "median": 1.5,
+      "over10": 17
+     },
+     "Dialer Pricing": {
+      "avg": 39.2,
+      "visits": 124,
+      "median": 1.5,
+      "over10": 29
+     },
+     "Gong Integration": {
+      "avg": 3.7,
+      "visits": 7,
+      "median": 0.0,
+      "over10": 14
+     },
+     "Power Dialer": {
+      "avg": 17.5,
+      "visits": 22,
+      "median": 3.0,
+      "over10": 36
      },
      "Outreach Alt": {
       "avg": 52.0,
@@ -10863,17 +10845,35 @@
       "median": 6.0,
       "over10": 39
      },
+     "Connect AI": {
+      "avg": 16.5,
+      "visits": 26,
+      "median": 5.5,
+      "over10": 35
+     },
+     "India Dialer": {
+      "avg": 8.9,
+      "visits": 17,
+      "median": 3.0,
+      "over10": 29
+     },
      "Parallel Dialer": {
       "avg": 12.0,
       "visits": 38,
       "median": 1.0,
       "over10": 26
      },
-     "Reply Alt": {
-      "avg": 28.9,
-      "visits": 18,
+     "Cold Calling": {
+      "avg": 0.0,
+      "visits": 3,
       "median": 0.0,
-      "over10": 22
+      "over10": 0
+     },
+     "Orum Alt": {
+      "avg": 2.5,
+      "visits": 4,
+      "median": 0.5,
+      "over10": 0
      }
     }
    },
@@ -10883,39 +10883,39 @@
    "partial": false
   },
   {
-   "visitors": 985,
-   "visitors_raw": 4767,
+   "visitors": 1068,
+   "visitors_raw": 4981,
    "demos": 5,
    "trials": 4,
    "demo_mql": 1,
    "trial_mql": 1,
-   "conv": 0.91,
-   "demo_clicks": 26,
-   "trial_clicks": 14,
+   "conv": 0.84,
+   "demo_clicks": 29,
+   "trial_clicks": 16,
    "regions": {
     "AMEA": {
-     "visitors": 421,
+     "visitors": 456,
      "demos": 3,
      "trials": 3,
-     "demo_clicks": 16,
-     "trial_clicks": 7
+     "demo_clicks": 19,
+     "trial_clicks": 9
     },
     "North America": {
-     "visitors": 360,
+     "visitors": 386,
      "demos": 0,
      "trials": 1,
      "demo_clicks": 7,
      "trial_clicks": 4
     },
     "Europe / UK": {
-     "visitors": 153,
+     "visitors": 168,
      "demos": 2,
      "trials": 0,
      "demo_clicks": 2,
      "trial_clicks": 2
     },
     "Latin America": {
-     "visitors": 58,
+     "visitors": 61,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 1,
@@ -10924,42 +10924,42 @@
    },
    "sources": {
     "Organic Search (SEO and AEO)": {
-     "visitors": 284,
+     "visitors": 312,
      "demos": 5,
      "trials": 3,
-     "demo_clicks": 14,
-     "trial_clicks": 9
+     "demo_clicks": 17,
+     "trial_clicks": 10
     },
     "Direct (source not found)": {
-     "visitors": 458,
+     "visitors": 480,
      "demos": 0,
      "trials": 1,
      "demo_clicks": 5,
-     "trial_clicks": 2
+     "trial_clicks": 3
     },
     "Social Media": {
-     "visitors": 15,
+     "visitors": 17,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
      "trial_clicks": 0
     },
     "Email": {
-     "visitors": 179,
+     "visitors": 209,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 6,
      "trial_clicks": 0
     },
     "Referral": {
-     "visitors": 34,
+     "visitors": 38,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 1,
      "trial_clicks": 2
     },
     "Paid Search (Google Ads)": {
-     "visitors": 29,
+     "visitors": 30,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
@@ -10976,27 +10976,27 @@
    "region_sources": {
     "AMEA": {
      "Organic Search (SEO and AEO)": {
-      "visitors": 177,
+      "visitors": 197,
       "demos": 3,
       "trials": 3
      },
      "Direct (source not found)": {
-      "visitors": 181,
+      "visitors": 192,
       "demos": 0,
       "trials": 0
      },
      "Social Media": {
-      "visitors": 11,
+      "visitors": 13,
       "demos": 0,
       "trials": 0
      },
      "Email": {
-      "visitors": 43,
+      "visitors": 45,
       "demos": 0,
       "trials": 0
      },
      "Referral": {
-      "visitors": 18,
+      "visitors": 22,
       "demos": 0,
       "trials": 0
      },
@@ -11013,12 +11013,12 @@
     },
     "North America": {
      "Organic Search (SEO and AEO)": {
-      "visitors": 54,
+      "visitors": 55,
       "demos": 0,
       "trials": 0
      },
      "Direct (source not found)": {
-      "visitors": 178,
+      "visitors": 179,
       "demos": 0,
       "trials": 1
      },
@@ -11028,7 +11028,7 @@
       "trials": 0
      },
      "Email": {
-      "visitors": 96,
+      "visitors": 119,
       "demos": 0,
       "trials": 0
      },
@@ -11038,7 +11038,7 @@
       "trials": 0
      },
      "Paid Search (Google Ads)": {
-      "visitors": 24,
+      "visitors": 25,
       "demos": 0,
       "trials": 0
      },
@@ -11050,12 +11050,12 @@
     },
     "Europe / UK": {
      "Organic Search (SEO and AEO)": {
-      "visitors": 36,
+      "visitors": 42,
       "demos": 2,
       "trials": 0
      },
      "Direct (source not found)": {
-      "visitors": 72,
+      "visitors": 76,
       "demos": 0,
       "trials": 0
      },
@@ -11065,7 +11065,7 @@
       "trials": 0
      },
      "Email": {
-      "visitors": 40,
+      "visitors": 45,
       "demos": 0,
       "trials": 0
      },
@@ -11087,12 +11087,12 @@
     },
     "Latin America": {
      "Organic Search (SEO and AEO)": {
-      "visitors": 17,
+      "visitors": 18,
       "demos": 0,
       "trials": 0
      },
      "Direct (source not found)": {
-      "visitors": 30,
+      "visitors": 32,
       "demos": 0,
       "trials": 0
      },
@@ -11125,28 +11125,28 @@
    },
    "pages": {
     "Homepage": {
-     "visitors": 542,
+     "visitors": 609,
      "demos": 2,
      "trials": 3,
-     "demo_clicks": 18,
+     "demo_clicks": 19,
      "trial_clicks": 7
     },
     "SEP Pricing": {
-     "visitors": 89,
+     "visitors": 98,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
-     "trial_clicks": 1
+     "trial_clicks": 3
     },
     "Dialer Pricing": {
-     "visitors": 28,
+     "visitors": 31,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 1,
      "trial_clicks": 2
     },
     "Connect AI": {
-     "visitors": 8,
+     "visitors": 9,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
@@ -11167,7 +11167,7 @@
      "trial_clicks": 0
     },
     "Cold Calling": {
-     "visitors": 0,
+     "visitors": 1,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
@@ -11181,14 +11181,14 @@
      "trial_clicks": 0
     },
     "Apollo Alt": {
-     "visitors": 6,
+     "visitors": 8,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 1,
      "trial_clicks": 1
     },
     "Salesloft Alt": {
-     "visitors": 8,
+     "visitors": 9,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
@@ -11219,11 +11219,11 @@
      "visitors": 2,
      "demos": 1,
      "trials": 0,
-     "demo_clicks": 0,
+     "demo_clicks": 1,
      "trial_clicks": 0
     },
     "AI Call Coaching": {
-     "visitors": 3,
+     "visitors": 4,
      "demos": 0,
      "trials": 0,
      "demo_clicks": 0,
@@ -11273,9 +11273,9 @@
     }
    },
    "blog": {
-    "visitors": 167,
-    "entered": 157,
-    "to_site": 9,
+    "visitors": 177,
+    "entered": 164,
+    "to_site": 11,
     "demo_clicks": 1,
     "trial_clicks": 2,
     "demos": 0,
@@ -11359,6 +11359,17 @@
       "trials": 0
      },
      {
+      "path": "/blog/cold-calling-software",
+      "visitors": 4,
+      "entered": 3,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
       "path": "/blog/email-sequence-software",
       "visitors": 4,
       "entered": 3,
@@ -11370,42 +11381,9 @@
       "trials": 0
      },
      {
-      "path": "/blog/quotation-follow-up-email",
+      "path": "/blog/find-email-address-by-phone-number",
       "visitors": 4,
       "entered": 4,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/cold-calling-software",
-      "visitors": 3,
-      "entered": 3,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/cold-calling",
-      "visitors": 3,
-      "entered": 3,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/find-email-address-by-phone-number",
-      "visitors": 3,
-      "entered": 3,
       "to_site": 1,
       "next": [
        [
@@ -11423,6 +11401,28 @@
       ],
       "demo_clicks": 0,
       "trial_clicks": 1,
+      "demos": 0,
+      "trials": 0
+     },
+     {
+      "path": "/blog/quotation-follow-up-email",
+      "visitors": 4,
+      "entered": 4,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
+      "path": "/blog/cold-calling",
+      "visitors": 3,
+      "entered": 3,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
       "demos": 0,
       "trials": 0
      },
@@ -11449,11 +11449,38 @@
       "trials": 0
      },
      {
+      "path": "/blog/335-area-codes-vs-20-why-local-presence-depth-decides-your-connect-rate",
+      "visitors": 2,
+      "entered": 1,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
       "path": "/blog/build-a-prospect-list",
       "visitors": 2,
       "entered": 2,
       "to_site": 0,
       "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
+      "path": "/blog/cnam-registration-how-branded-caller-id-changes-pickup-rates",
+      "visitors": 2,
+      "entered": 1,
+      "to_site": 1,
+      "next": [
+       [
+        "Connect AI",
+        1
+       ]
+      ],
       "demo_clicks": 0,
       "trial_clicks": 0,
       "demos": 0,
@@ -11493,7 +11520,34 @@
       "trials": 0
      },
      {
+      "path": "/blog/cold-email-software",
+      "visitors": 2,
+      "entered": 2,
+      "to_site": 1,
+      "next": [
+       [
+        "Homepage",
+        1
+       ]
+      ],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
       "path": "/blog/cold-email-statistics",
+      "visitors": 2,
+      "entered": 2,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
+      "path": "/blog/cold-email-to-ceo",
       "visitors": 2,
       "entered": 2,
       "to_site": 0,
@@ -11507,6 +11561,17 @@
       "path": "/blog/cold-emailing-tips-from-sales-reps",
       "visitors": 2,
       "entered": 2,
+      "to_site": 0,
+      "next": [],
+      "demo_clicks": 0,
+      "trial_clicks": 0,
+      "demos": 0,
+      "trials": 0
+     },
+     {
+      "path": "/blog/does-your-dialer-really-have-enough-local-numbers-to-rotate-through",
+      "visitors": 2,
+      "entered": 0,
       "to_site": 0,
       "next": [],
       "demo_clicks": 0,
@@ -11573,89 +11638,77 @@
       "trial_clicks": 0,
       "demos": 0,
       "trials": 0
-     },
-     {
-      "path": "/blog/parallel-dialer-software",
-      "visitors": 2,
-      "entered": 1,
-      "to_site": 1,
-      "next": [
-       [
-        "/klenty-for-india-calling",
-        1
-       ]
-      ],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/sales-meetings",
-      "visitors": 2,
-      "entered": 2,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/sales-memes",
-      "visitors": 2,
-      "entered": 2,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/17-best-zoho-crm-integrations-to-power-your-lead-generation",
-      "visitors": 1,
-      "entered": 1,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
-     },
-     {
-      "path": "/blog/7-questions-every-sales-team-should-ask",
-      "visitors": 1,
-      "entered": 0,
-      "to_site": 0,
-      "next": [],
-      "demo_clicks": 0,
-      "trial_clicks": 0,
-      "demos": 0,
-      "trials": 0
      }
     ]
    },
    "engagement": {
     "site": {
-     "avg": 25.0,
-     "users": 960,
-     "visits": 1872,
+     "avg": 26.1,
+     "users": 1043,
+     "visits": 2098,
      "median": 2.0,
-     "over10": 27
+     "over10": 28
     },
     "pages": {
+     "SEP Pricing": {
+      "avg": 29.1,
+      "visits": 188,
+      "median": 3.0,
+      "over10": 29
+     },
      "Global Dialer": {
-      "avg": 46.0,
-      "visits": 4,
-      "median": 19.5,
-      "over10": 75
+      "avg": 84.5,
+      "visits": 7,
+      "median": 15.0,
+      "over10": 57
+     },
+     "Apollo Alt": {
+      "avg": 17.1,
+      "visits": 13,
+      "median": 1.0,
+      "over10": 23
+     },
+     "Homepage": {
+      "avg": 11.2,
+      "visits": 1086,
+      "median": 1.0,
+      "over10": 15
      },
      "Salesloft Alt": {
-      "avg": 29.2,
-      "visits": 16,
+      "avg": 29.9,
+      "visits": 19,
       "median": 2.0,
+      "over10": 26
+     },
+     "AI Call Coaching": {
+      "avg": 33.2,
+      "visits": 8,
+      "median": 7.0,
       "over10": 25
+     },
+     "US Dialer": {
+      "avg": 17.9,
+      "visits": 10,
+      "median": 7.0,
+      "over10": 50
+     },
+     "Reply Alt": {
+      "avg": 19.2,
+      "visits": 5,
+      "median": 8.0,
+      "over10": 40
+     },
+     "Nooks Alt": {
+      "avg": 60.0,
+      "visits": 16,
+      "median": 3.5,
+      "over10": 31
+     },
+     "Videos (Resources)": {
+      "avg": 2.7,
+      "visits": 3,
+      "median": 2.0,
+      "over10": 0
      },
      "Dynamic Presence": {
       "avg": 2.5,
@@ -11663,16 +11716,16 @@
       "median": 2.0,
       "over10": 0
      },
+     "Dialer Pricing": {
+      "avg": 29.6,
+      "visits": 60,
+      "median": 2.5,
+      "over10": 30
+     },
      "Gong Integration": {
       "avg": 1.5,
       "visits": 2,
       "median": 1.5,
-      "over10": 0
-     },
-     "Orum Alt": {
-      "avg": 4.0,
-      "visits": 2,
-      "median": 2.0,
       "over10": 0
      },
      "Power Dialer": {
@@ -11681,35 +11734,17 @@
       "median": 0.0,
       "over10": 0
      },
-     "Homepage": {
-      "avg": 10.9,
-      "visits": 955,
-      "median": 1.0,
-      "over10": 14
-     },
-     "Dialer Pricing": {
-      "avg": 30.2,
-      "visits": 56,
-      "median": 2.0,
+     "Outreach Alt": {
+      "avg": 61.4,
+      "visits": 24,
+      "median": 2.5,
       "over10": 29
      },
      "Connect AI": {
-      "avg": 16.8,
-      "visits": 11,
-      "median": 5.0,
-      "over10": 36
-     },
-     "Videos (Resources)": {
-      "avg": 2.7,
-      "visits": 3,
-      "median": 2.0,
-      "over10": 0
-     },
-     "US Dialer": {
-      "avg": 17.9,
-      "visits": 10,
-      "median": 7.0,
-      "over10": 50
+      "avg": 14.9,
+      "visits": 12,
+      "median": 3.5,
+      "over10": 33
      },
      "India Dialer": {
       "avg": 44.0,
@@ -11717,47 +11752,23 @@
       "median": 8.0,
       "over10": 33
      },
-     "SEP Pricing": {
-      "avg": 30.4,
-      "visits": 170,
-      "median": 3.0,
-      "over10": 29
-     },
-     "Nooks Alt": {
-      "avg": 60.0,
-      "visits": 16,
-      "median": 3.5,
-      "over10": 31
-     },
-     "Apollo Alt": {
-      "avg": 22.3,
-      "visits": 11,
-      "median": 1.0,
-      "over10": 27
-     },
-     "AI Call Coaching": {
-      "avg": 10.0,
-      "visits": 6,
-      "median": 4.5,
-      "over10": 0
-     },
-     "Outreach Alt": {
-      "avg": 34.7,
-      "visits": 21,
-      "median": 2.0,
-      "over10": 29
-     },
      "Parallel Dialer": {
       "avg": 13.8,
       "visits": 18,
       "median": 2.0,
       "over10": 11
      },
-     "Reply Alt": {
-      "avg": 19.2,
-      "visits": 5,
-      "median": 8.0,
-      "over10": 40
+     "Cold Calling": {
+      "avg": 0.0,
+      "visits": 2,
+      "median": 0.0,
+      "over10": 0
+     },
+     "Orum Alt": {
+      "avg": 4.0,
+      "visits": 2,
+      "median": 2.0,
+      "over10": 0
      }
     }
    },
