@@ -168,6 +168,96 @@ def cross_visitors(s, e):
     return out
 
 
+# ------------------------------------------------------------------ demo / free trial clicks
+# Clicks are key actions, so the agreed bot rule keeps every clicker (key-action rescue): count all people who clicked on the live site.
+DEMO_CLICK = ga4.inl("eventName", ["demo_button_clicks", "one_tap_signup"])   # "Book a demo" button + one-tap (opens the demo pop-up)
+TRIAL_CLICK = ga4.sf("eventName", "signup_button_clicks")                      # the Free Trial button
+
+
+def _clicks_by(dims, flt, s, e, key):
+    out = {}
+    for r in ga4.run(flt, ["totalUsers"], dims, s, e):
+        k = key(ga4.dv(r))
+        if k is not None: out[k] = out.get(k, 0) + ga4.mv(r)[0]
+    return out
+
+
+def click_stats(s, e):
+    """People who clicked demo / free trial: whole site, per tracked page, per region, per source."""
+    out = {"demo_clicks": round(ga4.distinct(DEMO_CLICK, s, e)), "trial_clicks": round(ga4.distinct(TRIAL_CLICK, s, e))}
+    for k, f in (("demo_clicks", DEMO_CLICK), ("trial_clicks", TRIAL_CLICK)):
+        out["pages_" + k] = _clicks_by(["pagePath"], ga4._and(TRK, f), s, e, lambda d: NAME_BY_PATH.get(d[0].rstrip("/") or "/"))
+        out["regions_" + k] = _clicks_by(["country"], f, s, e, lambda d: region_of(d[0]))
+        out["sources_" + k] = _clicks_by(["sessionDefaultChannelGroup", "sessionSourceMedium"], f, s, e, lambda d: source_of(d[0], d[1]))
+    return out
+
+
+# ------------------------------------------------------------------ blog posts (top posts of the week, refreshed every run)
+BLOG_TOP = 30   # keep 30 so the dashboard can show which of last week's top 20 dropped out
+_BEG = lambda f, v: {"filter": {"fieldName": f, "stringFilter": {"value": v, "matchType": "BEGINS_WITH"}}}
+BLOG_PV, BLOG_LAND = _BEG("pagePath", "/blog/"), _BEG("landingPage", "/blog/")
+NOT_BLOG = ga4.NOT(_BEG("pagePath", "/blog"))
+PAGE_VIEW = ga4.sf("eventName", "page_view")
+clean_path = lambda p: ((p or "").split("?")[0].split("#")[0].rstrip("/")) or "/"
+is_post = lambda p: p.startswith("/blog/") and not p.startswith(("/blog/page/", "/blog/category/", "/blog/tag/", "/blog/author/"))   # posts only, not listing pages
+
+
+def _by_path(flt, dims, s, e, pick):
+    out = {}
+    for r in ga4.run(flt, ["totalUsers"], dims, s, e):
+        k = pick([clean_path(x) for x in ga4.dv(r)])
+        if k: out[k] = out.get(k, 0) + ga4.mv(r)[0]
+    return out
+
+
+def _post_clicks(f, s, e):
+    """People per post who clicked: in a visit that started on the post (anywhere on the site), or on the post page in a visit that started elsewhere."""
+    a = _by_path(ga4._and(BLOG_LAND, f), ["landingPage"], s, e, lambda d: d[0] if is_post(d[0]) else None)
+    b = _by_path(ga4._and(BLOG_PV, f), ["landingPage", "pagePath"], s, e,
+                 lambda d: d[1] if is_post(d[1]) and d[0] != d[1] else None)
+    return {p: a.get(p, 0) + b.get(p, 0) for p in set(a) | set(b)}
+
+
+def blog_stats(s, e, deals, out_ids):
+    """Blog summary + the week's top posts by real visitors (bot rule + key-action rescue, like the tracked pages)."""
+    vis = _by_path(ga4._and(BLOG_PV, ga4.CLEAN2), ["pagePath"], s, e, lambda d: d[0] if is_post(d[0]) else None)
+    d7 = ga4.D6 + ["pagePath"]
+    seg = {tuple(ga4.dv(r)): ga4.mv(r)[0] for r in ga4.run(ga4._and(BLOG_PV, ga4.SEG), ["totalUsers"], d7, s, e)}
+    for r in ga4.run(ga4._and(BLOG_PV, ga4.SEG, ga4.inl("eventName", ga4.KEYEV)), ["totalUsers"], d7, s, e):
+        k = tuple(ga4.dv(r)); p = clean_path(k[6])
+        if ga4.mv(r)[0] > 0 and k in seg and is_post(p): vis[p] = vis.get(p, 0) + min(seg[k], ga4.mv(r)[0])
+    land = lambda d: d[0] if is_post(d[0]) else None
+    entered = _by_path(ga4._and(BLOG_LAND, ga4.CLEAN2), ["landingPage"], s, e, land)
+    moved = _by_path(ga4._and(BLOG_LAND, ga4.CLEAN2, PAGE_VIEW, NOT_BLOG), ["landingPage"], s, e, land)
+    nxt = {}
+    for r in ga4.run(ga4._and(BLOG_LAND, ga4.CLEAN2, PAGE_VIEW, NOT_BLOG), ["totalUsers"], ["landingPage", "pagePath"], s, e):
+        lp, pp = (clean_path(x) for x in ga4.dv(r))
+        if is_post(lp):
+            name = NAME_BY_PATH.get(pp, pp)
+            g = nxt.setdefault(lp, {}); g[name] = g.get(name, 0) + ga4.mv(r)[0]
+    dclk, tclk = _post_clicks(DEMO_CLICK, s, e), _post_clicks(TRIAL_CLICK, s, e)
+    # Pipedrive leads credited to a post: same page rule as the tracked pages (demos: submit page, else landing page; trials: landing page)
+    dm = pd.pick(deals, pd.DEMO_TYPES, pd.DEMO_PIPES, s, e, out_ids, True)
+    tr = pd.pick(deals, pd.TRIAL_TYPES, pd.TRIAL_PIPES, s, e, out_ids, False)
+    leads = {}
+    for kind, rows, page in (("demos", dm, lambda x: x["custom_fields"].get(pd.SP) or x["custom_fields"].get(pd.LP)),
+                             ("trials", tr, lambda x: x["custom_fields"].get(pd.LP))):
+        for x in rows:
+            p = pd.url_path(page(x)) or ""
+            if is_post(p): leads.setdefault(p, {"demos": 0, "trials": 0})[kind] += 1
+    top = sorted(vis, key=lambda p: -vis[p])[:BLOG_TOP]
+    posts = [{"path": p, "visitors": round(vis[p]), "entered": round(entered.get(p, 0)), "to_site": round(moved.get(p, 0)),
+              "next": [[n, round(c)] for n, c in sorted(nxt.get(p, {}).items(), key=lambda kv: -kv[1])[:3]],
+              "demo_clicks": round(dclk.get(p, 0)), "trial_clicks": round(tclk.get(p, 0)),
+              **leads.get(p, {"demos": 0, "trials": 0})} for p in top]
+    return {"visitors": round(ga4.distinct(ga4._and(BLOG_PV, ga4.CLEAN2), s, e)),
+            "entered": round(ga4.distinct(ga4._and(BLOG_LAND, ga4.CLEAN2), s, e)),
+            "to_site": round(ga4.distinct(ga4._and(BLOG_LAND, ga4.CLEAN2, PAGE_VIEW, NOT_BLOG), s, e)),
+            "demo_clicks": round(ga4.distinct(ga4.AND(ga4.OR(BLOG_LAND, BLOG_PV), DEMO_CLICK), s, e)),
+            "trial_clicks": round(ga4.distinct(ga4.AND(ga4.OR(BLOG_LAND, BLOG_PV), TRIAL_CLICK), s, e)),
+            "demos": sum(v["demos"] for v in leads.values()), "trials": sum(v["trials"] for v in leads.values()), "posts": posts}
+
+
 # ------------------------------------------------------------------ one window
 def window_metrics(s, e, deals, out_ids, with_pages=True):
     m = site_numbers(s, e)
@@ -177,12 +267,16 @@ def window_metrics(s, e, deals, out_ids, with_pages=True):
     if with_pages:
         rv, sv = region_source_visitors(s, e)
         rd, sd = pd.group_stats(deals, s, e, out_ids)
-        m["regions"] = {k: {"visitors": rv[k], **rd[k]} for k in pd.REGIONS}
-        m["sources"] = {k: {"visitors": sv[k], **sd[k]} for k in pd.SOURCES}
+        ck = click_stats(s, e)
+        m["demo_clicks"], m["trial_clicks"] = ck["demo_clicks"], ck["trial_clicks"]
+        clk = lambda grp, k: {"demo_clicks": round(ck[grp + "_demo_clicks"].get(k, 0)), "trial_clicks": round(ck[grp + "_trial_clicks"].get(k, 0))}
+        m["regions"] = {k: {"visitors": rv[k], **rd[k], **clk("regions", k)} for k in pd.REGIONS}
+        m["sources"] = {k: {"visitors": sv[k], **sd[k], **clk("sources", k)} for k in pd.SOURCES}
         cv, cd = cross_visitors(s, e), pd.cross_stats(deals, s, e, out_ids)
         m["region_sources"] = {r: {n: {"visitors": round(cv[r][n]), **cd[r][n]} for n in pd.SOURCES} for r in pd.REGIONS}
         pv = page_visitors(s, e)
-        m["pages"] = {p["name"]: {"visitors": round(pv.get(p["name"], 0)), **ds["pages"][p["name"]]} for p in PAGES}
+        m["pages"] = {p["name"]: {"visitors": round(pv.get(p["name"], 0)), **ds["pages"][p["name"]], **clk("pages", p["name"])} for p in PAGES}
+        m["blog"] = blog_stats(s, e, deals, out_ids)
     return m
 
 
@@ -220,7 +314,8 @@ def main():
         m.update({"start": str(s), "end": str(e), "label": label(s, wins[i][0] + timedelta(days=6)), "partial": partial})
         if partial:     # same weekdays one week earlier, for the tile comparison
             ps, pe = s - timedelta(days=7), e - timedelta(days=7)
-            m["prior"] = {"start": str(ps), "end": str(pe), **window_metrics(ps, pe, deals, out_ids, with_pages=False)}
+            # with the page/region/source/blog detail too, so the tables compare like with like
+            m["prior"] = {"start": str(ps), "end": str(pe), **window_metrics(ps, pe, deals, out_ids)}
         weeks.append(m)
     data = {"generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "mode": a.mode,
             "pages": PAGES, "weeks": weeks[1:] if len(weeks) > 12 else weeks}

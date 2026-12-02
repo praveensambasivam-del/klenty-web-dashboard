@@ -59,6 +59,11 @@ tr.nw td{background:#0b0b0b}
 .tag{font-size:11px;color:var(--soft);border:1px solid #444;border-radius:4px;padding:1px 6px;margin-left:8px}
 .few{font-size:11px;color:var(--mute);margin-right:10px}
 .note{font-size:12px;color:var(--mute);margin-top:10px}
+.ch{display:block;font-size:11px;line-height:1.2;margin-top:1px}.ch.sm{color:#6b6b6b;font-size:10px}
+td.k{color:var(--soft)}
+.post a{color:var(--ink);text-decoration:none}.post a:hover{text-decoration:underline}
+.post .nx{display:block;font-size:11.5px;color:var(--mute);margin-top:2px}
+.scroll{overflow-x:auto}
 @media(max-width:700px){h1{font-size:24px}.tile .n{font-size:28px}table{font-size:13px}th,td{padding:7px 5px}.wrap{padding:20px 14px 60px}}
 </style>
 </head>
@@ -87,6 +92,7 @@ tr.nw td{background:#0b0b0b}
     <button data-s="site" class="on">Site traffic</button>
     <button data-s="src">Sources</button>
     <button data-s="pg">Tracked pages</button>
+    <button data-s="blog">Blog</button>
     <button data-s="eng">Engagement</button>
   </div>
 
@@ -103,10 +109,9 @@ tr.nw td{background:#0b0b0b}
     <div class="note" id="gnote"></div>
 
     <div class="block">
-      <div class="head"><div><h2>Regions, week by week</h2><div class="sub">Pick a month to see each of its weeks.</div></div>
-        <div><label class="sl" for="selMon">Month</label><select id="selMon"></select></div></div>
-      <table><thead><tr><th>Region</th><th>Visitors</th><th>Demos</th><th>Trials</th><th>Conv. rate</th></tr></thead><tbody id="rtb"></tbody></table>
-      <div class="note" id="rnote">Whole site is the real total. A few visitors have no country or appear in more than one region, so the regions can add up slightly differently.</div>
+      <h2>Regions</h2><div class="sub" id="rsub"></div>
+      <div class="scroll"><table><thead><tr><th>Region</th><th>Visitors</th><th>Demo clicks</th><th>Demos</th><th>Free trial clicks</th><th>Free trials</th><th>Conv. rate</th></tr></thead><tbody id="rtb"></tbody></table></div>
+      <div class="note">Arrows compare with the previous week. Small grey arrows mean a change under 5% (under 0.1 pts for conversion). Whole site is the real total; a few visitors have no country or appear in more than one region, so the regions can add up slightly differently.</div>
     </div>
   </div>
 
@@ -122,14 +127,30 @@ tr.nw td{background:#0b0b0b}
     </div>
     <div class="chartbox"><canvas id="schart" role="img" aria-label="Weekly line graph by traffic source"></canvas></div>
     <div class="note" id="snote"></div>
+    <div class="block">
+      <h2>Sources</h2><div class="sub" id="stsub"></div>
+      <div class="scroll"><table><thead><tr><th>Source</th><th>Visitors</th><th>Demo clicks</th><th>Demos</th><th>Free trial clicks</th><th>Free trials</th><th>Conv. rate</th></tr></thead><tbody id="stb"></tbody></table></div>
+      <div class="note">Arrows compare with the previous week. Small grey arrows mean a change under 5% (under 0.1 pts for conversion).</div>
+    </div>
     <div class="note">Visitors use the traffic source GA4 records. Demos and trials use the Deal Source on the Pipedrive deal. Deals with no source count as Direct (source not found). Small sources move a lot week to week.</div>
   </div>
 
   <div class="sec" id="pg">
     <h2 id="ptitle">Tracked pages</h2>
     <div class="sub" id="psub"></div>
-    <table><thead><tr><th>Page</th><th>Visitors</th><th>Demos</th><th>Trials</th><th>Conv.</th></tr></thead><tbody id="ptb"></tbody></table>
+    <div class="scroll"><table><thead><tr><th>Page</th><th>Visitors</th><th>Demo clicks</th><th>Demos</th><th>Free trial clicks</th><th>Free trials</th><th>Conv. rate</th></tr></thead><tbody id="ptb"></tbody></table></div>
+    <div class="note">Arrows compare with the previous week. Small grey arrows mean a change under 5% (under 0.1 pts for conversion). Demo clicks = "Book a demo" button + one-tap (opens the demo pop-up). Free trial clicks = the Free Trial button. Clicks are people who clicked on that page.</div>
     <div class="note" id="pnote"></div>
+  </div>
+
+  <div class="sec" id="blog">
+    <h2>Blog: top 20 posts</h2>
+    <div class="sub" id="bsub"></div>
+    <div class="tiles" id="btiles"></div>
+    <div class="scroll"><table><thead><tr><th>Post</th><th>Visitors</th><th>Entered here</th><th>Went to the site</th><th>Demo clicks</th><th>Demos</th><th>Free trial clicks</th><th>Free trials</th></tr></thead><tbody id="btb"></tbody></table></div>
+    <div class="note">Top 20 posts of the selected week by real visitors (bots removed with the agreed rule), refreshed every week. <span class="tag" style="margin-left:0">New</span> = not in the previous week's top 20. Entered here = started their visit on the post. Went to the site = went on to a non-blog page; the pages they went to are listed under each post. Demo and free trial clicks = people who clicked in a visit that started on the post, or on the post itself. Demos and free trials = Pipedrive deals credited to the post. Arrows compare with the previous week.</div>
+    <div class="block"><h2>Dropped out of the top 20</h2><div class="sub" id="dsub"></div>
+      <div class="scroll"><table><thead><tr><th>Post</th><th>Rank last week</th><th>Visitors last week</th><th>Visitors this week</th></tr></thead><tbody id="dtb"></tbody></table></div></div>
   </div>
 
   <div class="sec" id="eng">
@@ -176,14 +197,16 @@ function render(){
 }
 function renderTab(){
   var w=D.weeks[weekIdx(sel.week)];
-  if(sel.tab==='site'){renderChart('chart','gsub','gnote',sel.reg,'regions','All regions');renderRegions()}
+  if(sel.tab==='site'){renderChart('chart','gsub','gnote',sel.reg,'regions','All regions');renderRegions(w)}
   else if(sel.tab==='src'){
     var scoped=sel.sreg!=='All regions', allSrc=sel.src==='All sources';
     if(!scoped)renderChart('schart','ssub','snote',sel.src,'sources','All sources');
     else renderChart('schart','ssub','snote',sel.src,'region_sources','All sources',function(x){
       var g=allSrc?(x.regions&&x.regions[sel.sreg]):(x.region_sources&&x.region_sources[sel.sreg]&&x.region_sources[sel.sreg][sel.src]);
-      return g?{v:g.visitors,d:g.demos,t:g.trials,ok:true}:{v:0,d:0,t:0,ok:false}},allSrc)}
+      return g?{v:g.visitors,d:g.demos,t:g.trials,ok:true}:{v:0,d:0,t:0,ok:false}},allSrc);
+    renderSources(w)}
   else if(sel.tab==='pg')renderPages(w);
+  else if(sel.tab==='blog')renderBlog(w);
   else renderEng(w);
 }
 
@@ -210,42 +233,80 @@ function renderChart(cid,subId,noteId,name,key,all,getter,bigOverride){
   var lab={id:'lab',afterDatasetsDraw:function(ch){var x=ch.ctx;x.font='500 12px Inter,sans-serif';x.textAlign='center';var off=[-12,20,-12,-12];
     ch.data.datasets.forEach(function(d,di){x.fillStyle=d.borderColor;ch.getDatasetMeta(di).data.forEach(function(pt,k){
       var t=di===3?d.data[k].toFixed(1)+'%':Math.round(d.data[k]).toLocaleString('en-US');x.fillText(t,pt.x,pt.y+off[di])})})}};
-  Chart.defaults.font.family='Inter,sans-serif';
+  if(window.Chart)Chart.defaults.font.family='Inter,sans-serif';
   var cfg={type:'line',plugins:[lab],data:{labels:labels,datasets:[ds('Visitors',V,'#4ade80','y','circle'),ds('Demo requests',Dm,'#fbbf24','y1','rect'),ds('Trials',Tr,'#2dd4bf','y1','triangle'),ds('Conversion rate %',R,'#fb7185','y2','rectRot')]},
     options:{responsive:true,maintainAspectRatio:false,layout:{padding:{top:24,left:6,right:6}},interaction:{mode:'index',intersect:false},plugins:{legend:{display:false}},
       scales:{x:{offset:true,grid:{display:false},ticks:{color:'#a3a3a3',font:{size:12}},border:{color:'#262626'}},
         y:{position:'left',min:0,max:vmax,grid:{color:'#141414'},ticks:{color:'#a3a3a3'},border:{display:false},title:{display:true,text:'Visitors',color:'#4ade80'}},
         y1:{position:'right',min:0,max:dmax,grid:{display:false},ticks:{color:'#a3a3a3',precision:0},border:{display:false},title:{display:true,text:'Demos and trials',color:'#fbbf24'}},
         y2:{display:false,min:y2min,max:y2max}}}};
-  if(charts[cid])charts[cid].destroy(); charts[cid]=new Chart($(cid),cfg);
+  try{if(charts[cid])charts[cid].destroy(); charts[cid]=new Chart($(cid),cfg)}catch(e){}   // tables below still draw if the chart library fails to load
   $(noteId).textContent=missing?'Some weeks have no '+(key==='regions'?'region':key==='sources'?'source':'region and source')+' data yet. The daily recalculation fills older weeks in.':(part?'The last week is not finished (dashed line).':'');
 }
 
-function renderRegions(){
-  var ws=D.weeks.filter(function(w){return w.start.slice(0,7)===sel.mon}), h='';
-  if(!ws.length){$('rtb').innerHTML='<tr><td colspan="5">No weeks in this month.</td></tr>';return}
-  ws.forEach(function(w){
-    h+='<tr class="wk"><td colspan="5">'+w.label+(w.partial?' (so far)':'')+'</td></tr>';
-    if(!w.regions){h+='<tr><td colspan="5" class="sub">Region numbers for this week appear after the next daily recalculation.</td></tr>';return}
-    REGS.forEach(function(r){var g=w.regions[r]||{visitors:0,demos:0,trials:0};
-      h+='<tr><td>'+r+'</td><td class="v">'+fmtN(g.visitors)+'</td><td class="d">'+g.demos+'</td><td class="t">'+g.trials+'</td><td class="c">'+(g.visitors?rate(g.demos,g.trials,g.visitors).toFixed(1)+'%':'-')+'</td></tr>'});
-    h+='<tr class="tot"><td>Whole site</td><td class="v">'+fmtN(w.visitors)+'</td><td class="d">'+w.demos+'</td><td class="t">'+w.trials+'</td><td class="c">'+w.conv.toFixed(1)+'%</td></tr>';
-  });
-  $('rtb').innerHTML=h;
+function chg(c,p,isRate){
+  if(p===undefined||p===null||c===undefined||c===null)return '';
+  var d,txt;
+  if(isRate){d=c-p;txt=Math.abs(d).toFixed(1)+' pts';if(Math.abs(d)<0.1)return '<span class="ch sm">'+(d>0?'▲':d<0?'▼':'▶')+' '+txt+'</span>'}
+  else{if(p===0){return c>0?'<span class="ch up">▲ from 0</span>':''}d=(c-p)/p*100;txt=Math.abs(d).toFixed(0)+'%';if(Math.abs(d)<5)return '<span class="ch sm">'+(d>0?'▲':d<0?'▼':'▶')+' '+txt+'</span>'}
+  return '<span class="ch '+(d>0?'up':'dn')+'">'+(d>0?'▲ ':'▼ ')+txt+'</span>';}
+var COLS=[['visitors','v'],['demo_clicks','k'],['demos','d'],['trial_clicks','k'],['trials','t']];
+function mrow(name,m,p,cls){
+  m=m||{};var h='<tr'+(cls?' class="'+cls+'"':'')+'><td>'+name+'</td>';
+  COLS.forEach(function(c){var v=m[c[0]];h+='<td class="'+c[1]+'">'+(v===undefined?'-':fmtN(v))+(p&&v!==undefined?chg(v,p[c[0]]):'')+'</td>'});
+  var r=m.visitors?rate(m.demos||0,m.trials||0,m.visitors):null, pr=p&&p.visitors?rate(p.demos||0,p.trials||0,p.visitors):null;
+  return h+'<td class="c">'+(r===null?'-':r.toFixed(1)+'%')+(r!==null&&pr!==null?chg(r,pr,true):'')+'</td></tr>';}
+function cmpText(w,p){return 'Week of '+w.label+(w.partial?' (so far)':'')+(p?', compared with '+(w.partial&&w.prior?'the same days of the previous week':'the week of '+p.label):'')}
+function renderRegions(w){
+  var p=priorOf(weekIdx(sel.week));$('rsub').textContent=cmpText(w,p);
+  if(!w.regions){$('rtb').innerHTML='<tr><td colspan="7" class="sub">Region numbers for this week appear after the next daily recalculation.</td></tr>';return}
+  var h='';REGS.forEach(function(r){h+=mrow(r,w.regions[r],p&&p.regions&&p.regions[r])});
+  $('rtb').innerHTML=h+mrow('Whole site',w,p,'tot');
 }
-
+function renderSources(w){
+  var p=priorOf(weekIdx(sel.week));$('stsub').textContent=cmpText(w,p);
+  if(!w.sources){$('stb').innerHTML='<tr><td colspan="7" class="sub">Source numbers for this week appear after the next daily recalculation.</td></tr>';return}
+  var h='';Object.keys(w.sources).forEach(function(s){h+=mrow(s,w.sources[s],p&&p.sources&&p.sources[s])});
+  $('stb').innerHTML=h+mrow('Whole site',w,p,'tot');
+}
 function isNew(pg,w){if(!pg.new_since)return false;var d=Date.parse(w.end)-Date.parse(pg.new_since);return d>=0&&d<60*864e5}
 function renderPages(w){
+  var p=priorOf(weekIdx(sel.week));
   $('ptitle').textContent='Tracked pages: '+D.pages.length;
-  $('psub').textContent='Week of '+w.label+(w.partial?' (so far)':'');
-  var rows=D.pages.map(function(pg){var m=w.pages[pg.name]||{visitors:0,demos:0,trials:0};return {pg:pg,m:m}});
+  $('psub').textContent=cmpText(w,p);
+  var rows=D.pages.map(function(pg){return {pg:pg,m:(w.pages&&w.pages[pg.name])||{visitors:0,demos:0,trials:0}}});
   rows.sort(function(a,b){return b.m.visitors-a.m.visitors});
   var h='',news=[];
-  rows.forEach(function(r){var m=r.m,nw=isNew(r.pg,w),c=m.visitors?((m.demos+m.trials)/m.visitors*100).toFixed(1)+'%':'-';
-    if(nw)news.push(r.pg);
-    h+='<tr'+(nw?' class="nw"':'')+'><td>'+r.pg.name+(nw?'<span class="tag">New</span>':'')+'</td><td class="v">'+fmtN(m.visitors)+'</td><td class="d">'+m.demos+'</td><td class="t">'+m.trials+'</td><td class="c">'+c+'</td></tr>'});
+  rows.forEach(function(r){var nw=isNew(r.pg,w);if(nw)news.push(r.pg);
+    h+=mrow(r.pg.name+(nw?'<span class="tag">New</span>':''),r.m,p&&p.pages&&p.pages[r.pg.name],nw?'nw':'')});
   $('ptb').innerHTML=h;
   $('pnote').textContent=news.length?'New pages: '+news.map(function(p){return p.name+' (launched '+p.new_since.slice(5).replace('-','/')+')'}).join(', ')+'. Their numbers cover only the days since launch.':'';
+}
+function postName(path){var s=path.replace(/^\/blog\//,'').replace(/-/g,' ');s=s.charAt(0).toUpperCase()+s.slice(1);return s.length>70?s.slice(0,68)+'…':s}
+function renderBlog(w){
+  var p=priorOf(weekIdx(sel.week)),b=w.blog,pb=p&&p.blog;
+  $('bsub').textContent=cmpText(w,p);
+  if(!b){$('btiles').innerHTML='';$('btb').innerHTML='<tr><td colspan="8" class="sub">Blog numbers for this week appear after the next daily recalculation.</td></tr>';$('dtb').innerHTML='';$('dsub').textContent='';return}
+  var pct2=function(x){return b.entered?Math.round(b.to_site/b.entered*100)+'%':'-'};
+  $('btiles').innerHTML=
+    tile('Blog visitors',fmtN(b.visitors),pb?'last week '+fmtN(pb.visitors):'',pb?arrow(pct(b.visitors,pb.visitors)):'','','#4ade80')+
+    tile('Went to the site',fmtN(b.to_site),'of '+fmtN(b.entered)+' who started on the blog ('+pct2()+')',pb?arrow(pct(b.to_site,pb.to_site)):'','','#a78bfa')+
+    tile('Demo clicks / demos',b.demo_clicks+' / '+b.demos,pb?'last week '+pb.demo_clicks+' / '+pb.demos:'','','','#fbbf24')+
+    tile('Free trial clicks / free trials',b.trial_clicks+' / '+b.trials,pb?'last week '+pb.trial_clicks+' / '+pb.trials:'','','','#2dd4bf');
+  var prev={},prevTop={};(pb?pb.posts:[]).forEach(function(x,i){prev[x.path]=x;if(i<20)prevTop[x.path]=i+1});
+  var top=b.posts.slice(0,20),h='';
+  top.forEach(function(x,i){var q=prev[x.path],nw=pb&&!prevTop[x.path];
+    var nx=x.next&&x.next.length?'<span class="nx">Went to: '+x.next.map(function(n){return n[0]+' '+n[1]}).join(' · ')+'</span>':'';
+    var cell=function(k,cls){return '<td class="'+cls+'">'+fmtN(x[k])+(q?chg(x[k],q[k]):'')+'</td>'};
+    h+='<tr'+(nw?' class="nw"':'')+'><td class="post">'+(i+1)+'. <a href="https://www.klenty.com'+x.path+'/" target="_blank" rel="noopener">'+postName(x.path)+'</a>'+(nw?'<span class="tag">New</span>':'')+nx+'</td>'+
+      cell('visitors','v')+cell('entered','k')+'<td class="k">'+fmtN(x.to_site)+(x.entered?' <span class="sub">('+Math.round(x.to_site/x.entered*100)+'%)</span>':'')+(q?chg(x.to_site,q.to_site):'')+'</td>'+
+      cell('demo_clicks','k')+cell('demos','d')+cell('trial_clicks','k')+cell('trials','t')+'</tr>'});
+  $('btb').innerHTML=h;
+  var cur={};b.posts.forEach(function(x){cur[x.path]=x});var curTop={};top.forEach(function(x){curTop[x.path]=1});
+  var dropped=Object.keys(prevTop).filter(function(k){return !curTop[k]}).sort(function(a,c){return prevTop[a]-prevTop[c]});
+  $('dsub').textContent=pb?'In the top 20 the week of '+p.label+', not this week':'';
+  $('dtb').innerHTML=!pb?'<tr><td colspan="4" class="sub">No previous week to compare with yet.</td></tr>':dropped.length?dropped.map(function(k){var c=cur[k];
+    return '<tr><td class="post"><a href="https://www.klenty.com'+k+'/" target="_blank" rel="noopener">'+postName(k)+'</a></td><td>'+prevTop[k]+'</td><td class="v">'+fmtN(prev[k].visitors)+'</td><td class="v">'+(c?fmtN(c.visitors):'<span class="sub">below the top 30</span>')+'</td></tr>'}).join(''):'<tr><td colspan="4" class="sub">No posts dropped out this week.</td></tr>';
 }
 function renderEng(w){
   var e=w.engagement; $('esub').textContent='How long people stay. Week of '+w.label+(w.partial?' (so far)':'')+', bots removed.';
@@ -268,9 +329,6 @@ function fillSelects(){
   $('selSReg').innerHTML=['All regions'].concat(REGS).map(function(r){return '<option>'+r+'</option>'}).join('');$('selSReg').value=sel.sreg;
   var srcs=Object.keys((D.weeks[D.weeks.length-1].sources)||{});
   $('selSrc').innerHTML=['All sources'].concat(srcs).map(function(r){return '<option>'+r+'</option>'}).join('');$('selSrc').value=sel.src;
-  var ms=[];D.weeks.forEach(function(w){var k=w.start.slice(0,7);if(ms.indexOf(k)<0)ms.push(k)});
-  $('selMon').innerHTML=ms.slice().reverse().map(function(k){return '<option value="'+k+'">'+MONTHS[+k.slice(5)-1]+' '+k.slice(0,4)+'</option>'}).join('');
-  if(!sel.mon||ms.indexOf(sel.mon)<0)sel.mon=ms[ms.length-1];$('selMon').value=sel.mon;
 }
 function reset(keepWeek){var n=D.weeks.length; if(!keepWeek)sel.week=D.weeks[n-1].start; sel.from=D.weeks[Math.max(0,n-4)].start; sel.to=D.weeks[n-1].start;sel.mon=null;fillSelects()}
 function freshness(){
@@ -290,7 +348,6 @@ $('nav').addEventListener('click',function(ev){var t=ev.target.dataset&&ev.targe
 $('selReg').addEventListener('change',function(){sel.reg=this.value;renderTab()});
 $('selSReg').addEventListener('change',function(){sel.sreg=this.value;renderTab()});
 $('selSrc').addEventListener('change',function(){sel.src=this.value;renderTab()});
-$('selMon').addEventListener('change',function(){sel.mon=this.value;renderRegions()});
 $('chips').addEventListener('click',function(ev){var k=ev.target.dataset&&ev.target.dataset.k;if(!k||!D)return;var n=D.weeks.length;
   if(k==='this'){sel.week=D.weeks[n-1].start;$('cpanel').style.display='none'}
   else if(k==='last'){sel.week=D.weeks[Math.max(0,n-2)].start;$('cpanel').style.display='none'}
@@ -300,7 +357,7 @@ $('apply').addEventListener('click',function(){
   var f=weekIdx($('selFrom').value),t=weekIdx($('selTo').value); if(f>t){var x=f;f=t;t=x}
   sel.week=$('selWeek').value;sel.from=D.weeks[f].start;sel.to=D.weeks[t].start;fillSelects();render()});
 $('reset').addEventListener('click',function(){reset(false);render()});
-var h0=(location.hash||'').slice(1);if(['site','src','pg','eng'].indexOf(h0)>=0)setTab(h0);
+var h0=(location.hash||'').slice(1);if(['site','src','pg','blog','eng'].indexOf(h0)>=0)setTab(h0);
 load(true);setInterval(function(){load(false)},10*60*1000);setInterval(function(){if(D)freshness()},60*1000);
 })();
 </script>
